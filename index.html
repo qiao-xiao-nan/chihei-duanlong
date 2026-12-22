@@ -2524,7 +2524,7 @@ function decorate(){sceneRefs();if(page!==0)return;
  box.insertAdjacentHTML('beforeend','<div id="webAudioReady"><button id="localEntry">选取本机音频</button><small>课堂可随教室音响静音看谱。个人听析可选取专辑版音频，仅在本机播放。</small></div>');
  $('localEntry').onclick=()=>$('file').click();
 }
-$('file').addEventListener('change',()=>{if($('file').files.length&&page===0)navigate(5)});
+$('file').addEventListener('change',()=>{if($('file').files.length&&page===0)navigate(5)},true);
 function previous(){if(page===4&&yiStep>0){yiStep--;navigate(4);return}if(page===5)yiStep=4;if(page===1&&part>0){part--;navigate(1);return}if(page===2)part=2;navigate(Math.max(0,page-1))}
 
 
