@@ -1,0 +1,2661 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>赤黑断龙 · 影之刃零交互式音乐赏析</title><meta name="description" content="从少年切磋到终局决战，循八条声部、三次合唱与《周易》唱词，重听魂与左殇的故事。"><meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--paper:#f7f0de;--gold:#e8b778;--aqua:#84ced3;--dim:#a9b7c5;--line:#a9b7c526;--ink:#101722;--title:KaiTi,STKaiti,"Songti SC",SimSun,serif;--mono:Consolas,monospace;background:var(--ink);color:var(--paper);font:15px/1.55 "Microsoft YaHei","PingFang SC",sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 12% 0,#24313b,transparent 58%),linear-gradient(115deg,#101722,#161a27);min-height:100vh}main{max-width:1440px;margin:auto;padding:0 4vw 18px}
+h1,h2,h3,p{margin:0}button,select{background:transparent;border:1px solid transparent;color:inherit;font:inherit;cursor:pointer;border-radius:5px;padding:5px 9px}button:hover,select:hover{color:var(--paper);background:#ffffff11}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold)}button[aria-pressed=true]{background:#e8b7781a;color:var(--gold);border-color:#e8b77855}option{background:#192131}svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+header,.row,.controls,.bar,.brand,.cap,.mini{display:flex;align-items:center;gap:12px}.right{margin-left:auto}header{padding:18px 0 14px;border-bottom:1px solid var(--line)}.seal{color:var(--gold);width:42px;height:48px;transform:rotate(-5deg)}h1{font: bold 35px/1.2 var(--title);letter-spacing:.1em}.credit,.caption,footer{color:var(--dim);font-size:13px}.credit{border-left:1px solid #ffffff33;padding-left:16px}.bar{padding:12px 0;flex-wrap:wrap;gap:10px}#section{font: bold 21px var(--title);letter-spacing:.04em}#num,.counter{color:var(--gold);font:15px var(--mono)}#section:after{content:' ﹀';font:12px sans-serif;color:var(--dim)}.legend{font-size:13px;color:var(--dim);display:flex;align-items:center;gap:10px}.legend b{color:var(--aqua)}.legend strong{height:8px;width:22px;border-radius:2px;display:inline-block;background:var(--aqua)}.legend .weak{opacity:.45;border:1px dashed white;background:transparent}
+.score{display:grid;grid-template-columns:155px 1fr;isolation:isolate;background:#0d1520b0;border-radius:8px;border:1px solid #ffffff15;overflow:hidden}#names{padding-top:30px;border-right:1px solid var(--line)}.lane{display:flex;align-items:center;width:100%;text-align:left;gap:10px;color:var(--c);height:clamp(34px,5.05vh,61px);border-top:1px solid #ffffff0c;border-radius:0;position:relative;white-space:nowrap}.lane svg{width:34px;height:30px;stroke-width:1.5}.lane:not(.playing){color:var(--dim)}.playing{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 16%,transparent),transparent);box-shadow:inset 3px 0 var(--c)}.playing:after{content:'';position:absolute;right:9px;width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 9px currentColor}
+.plot,.wave{position:relative;min-width:0}.plot canvas,.wave canvas,.plot input,.wave input{position:absolute;width:100%;height:100%;inset:0;margin:0}.plot input,.wave input{cursor:crosshair;opacity:0}.plot:focus-within,.wave:focus-within{box-shadow:inset 0 0 0 1px var(--gold)}.wave{height:34px;flex:1}.controls{gap:7px;padding:11px 0}.controls button{padding:6px 8px}#play{background:var(--gold);color:var(--ink);width:44px;height:44px;border-radius:50%}#play:hover{background:var(--paper)}#play svg{fill:currentColor;stroke-width:1}.controls .stamp{font:15px var(--mono);color:var(--dim);padding:0 8px}.stamp b{color:var(--paper)}#loop,select{font-size:14px;white-space:nowrap}#loop svg{width:17px}
+.subs{border-top:1px solid #e8b77855;border-bottom:1px solid var(--line);padding:14px 18px;background:linear-gradient(90deg,#e8b7780a,transparent);min-height:109px}.cap{gap:14px;align-items:baseline}.cap+.cap{margin-top:7px}.cap span{font-size:13px;letter-spacing:.13em;color:var(--aqua);flex-shrink:0}.cap p{font-size:17px}.story span{color:var(--gold)}.story p{font:bold clamp(20px,1.68vw,26px)/1.5 var(--title)}.subs button{min-width:105px;border-color:var(--line);font-size:14px;color:var(--gold)}.mini{gap:7px;flex-wrap:wrap;padding:16px 0 8px}.mini button{border:1px solid #ffffff20;font-size:14px;padding:6px 10px}.mini em,dialog em{font:13px var(--mono);color:var(--gold);margin-right:6px}footer{display:flex;justify-content:space-between;padding:8px 0;gap:10px;flex-wrap:wrap}
+dialog{background:#192331;color:var(--paper);border:1px solid #ffffff26;border-radius:10px;padding:0;width:min(640px,94vw);max-height:86dvh;box-shadow:0 22px 88px #0008}dialog::backdrop{background:#050e1db8;backdrop-filter:blur(6px)}dialog>.row{padding:14px 22px;background:#192331;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:1}dialog h2{font: bold 23px var(--title)}dialog h3{font-size:16px;color:var(--gold);margin:14px 0 5px}dialog p{line-height:1.84;margin-bottom:10px}#body{padding:6px 24px 22px}#body button{border:1px solid var(--line);margin:5px 5px 2px 0;text-align:left}#body .chapter{display:block;width:100%}#body a{color:var(--aqua);display:inline-block;margin-right:14px}#body .active{color:var(--gold)}#error{padding:14px;color:var(--gold)}[hidden]{display:none!important}
+@media(max-width:920px){main{padding:0 2vw}.legend{gap:6px}.score{grid-template-columns:133px 1fr}.lane{gap:5px;padding:4px 6px;font-size:14px}.mini{gap:5px}.subs{padding:12px}.subs button{min-width:87px}.brand{gap:8px}.credit{padding-left:8px}.controls{gap:3px}}
+@media(max-width:700px){header{padding:10px 0;gap:4px}h1{font-size:25px}.credit,.wide,.seal{display:none}.bar{gap:4px;padding:7px 0}.legend{font-size:11px;gap:5px}.legend strong{width:12px}#num{font-size:12px}#section{font-size:17px;padding:5px 2px}.score{grid-template-columns:92px 1fr}.lane{font-size:12px;padding:0 5px;gap:3px;height:clamp(31px,4.4dvh,46px)}.lane svg{width:21px}.playing:after{display:none}.controls{flex-wrap:wrap;justify-content:space-between;padding:6px 0}.wave{order:-1;flex-basis:100%;height:26px}.controls button,.controls select{padding:4px}.controls .stamp{padding:0;font-size:13px}#play{height:37px;width:37px}.subs{display:block;position:relative;padding:10px 5px}.cap{gap:6px;align-items:baseline}.cap p{font-size:14px}.cap span{font-size:11px;letter-spacing:0}.story p{font-size:17px}.subs button{position:absolute;right:0;bottom:-38px;font-size:13px;min-width:0}.mini{padding-top:12px}.mini .caption{width:100%;padding:5px 0}.mini button{font-size:13px;padding:5px}.mini em{font-size:12px}header button{font-size:13px;padding:6px}.caption{font-size:12px}#body{padding:6px 14px 18px}}
+@media(max-width:380px){.legend .weak,.legend .weak+span,.lane svg,#loop svg{display:none}.score{grid-template-columns:70px 1fr}.controls{gap:1px}.controls .stamp{font-size:12px}}
+#mode{border:1px solid var(--line);color:var(--aqua)}
+@media(max-width:700px){#mode{font-size:12px;padding:4px}header{gap:2px}}
+@media(max-height:780px) and (min-width:900px){header{padding:8px 0}.bar,.controls{padding:6px 0}.subs{min-height:90px;padding:8px 14px}.mini{padding-top:8px}}
+</style><style>
+#show{max-width:1520px;margin:auto;padding:0 4vw;color:#f6eedf}#topline,#pages{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff21;padding:14px 0;font-size:14px}#topline b{letter-spacing:.15em;color:#e5b578}#pages{border:0;border-top:1px solid #ffffff21;justify-content:space-between}#show button,#show a{color:#c8d4de;text-decoration:none;padding:9px 14px;cursor:pointer;border:1px solid #ffffff36;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit}#show .cta{background:#f0c68d;color:#17202b;border-color:transparent;font-weight:bold}#show :is(a,button):hover{border-color:#f0c68d;filter:brightness(1.12)}#show button[disabled]{opacity:.4;cursor:default}#show .end{margin-left:auto}
+#scene{min-height:calc(100svh - 160px);display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate;padding:38px 4vw;overflow:hidden}
+#scene h2{font:bold clamp(36px,4.6vw,76px)/1.32 var(--title);letter-spacing:.04em;margin:14px 0 18px;text-wrap:balance}#scene .big{font-size:clamp(68px,9vw,152px);letter-spacing:.1em}#scene .tag{color:#e8b778;letter-spacing:.16em;font-size:15px}#scene p{max-width:42em;color:#c0cdda;font-size:clamp(16px,1.4vw,22px);line-height:1.9;margin-bottom:12px}#scene .line{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}#scene .art{position:absolute;inset:0;z-index:-1;width:100%;height:100%;stroke:none;fill:initial}#scene .narrow{max-width:56%}#scene .pairs{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin:16px 0}#scene article{border-top:2px solid currentColor;padding-top:18px;color:#e8b778}#scene article+article{color:#84ced3}#scene h3{font:bold clamp(26px,2.5vw,44px) var(--title);margin-bottom:10px}#scene .choice{display:flex;align-items:flex-start;text-align:left;flex-direction:column;font-size:17px;flex:1;padding:20px;min-width:210px}#scene .choice b{font:20px var(--mono);color:#e8b778}#scene #answer{margin-top:20px;padding:14px 18px;border-left:3px solid #84ced3;background:#84ced310}#show small{color:#a9b7c5;font-size:13px}#pips{display:flex;gap:5px}#pips button{border:none;padding:8px 10px}#pips .lit{color:#e8b778;background:#e8b77814}
+#show.inPlay #scene{display:none}#show.inPlay #topline{padding:6px 0}body:has(.inPlay) main header{padding:7px 0}body:has(.inPlay) main header .brand{display:none}body:has(.inPlay) main footer{display:none}#barGo{color:var(--gold);border:1px solid #ffffff40}#screenPop svg{width:220px;height:auto;max-width:88%;background:white;stroke:none;fill:black;display:block;margin:14px auto}#screenPop a{color:#84ced3;overflow-wrap:anywhere}#screenPop{padding:24px;text-align:center}#screenPop p{margin:8px}
+@media(max-width:850px){#scene .narrow{max-width:100%}#scene .art{opacity:.48}#scene{padding:30px 2vw}#pips button{padding:5px;font-size:13px}#show small.tip{display:none}#topline{gap:5px}#topline b{letter-spacing:0}#show button,#show a{padding:7px 9px}#scene .pairs{grid-template-columns:1fr}#scene .choice{font-size:15px;min-width:130px;padding:12px}#scene .tag{font-size:13px}#scene .big{font-size:15vw}#scene h2{font-size:30px}}
+@media(max-width:620px){#pips button{font-size:0;padding:6px 2px}#pips button:after{content:'';background:currentColor;width:7px;height:7px;border-radius:50%}#topline b{font-size:12px}#topline{font-size:12px}#pages{gap:3px}#pages button{font-size:13px}#scene{min-height:calc(100svh - 140px)}}
+</style>
+<style>#scene:has(.stillBox){display:grid;grid-template-columns:39% 58%;gap:3%;align-items:center;padding:24px 0}#scene:has(.stillBox) .narrow{max-width:100%}#scene:has(.stillBox) h2{font-size:clamp(27px,3vw,54px)}#scene:has(.stillBox) .big{font-size:clamp(44px,6.2vw,102px)}#scene .sourceRow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}#scene .filmRef{font-size:13px;color:#90cecf;padding:4px 0;border:none}#scene .stillBox figcaption{text-align:right}@media(max-width:850px){#scene:has(.stillBox){display:flex;gap:15px}#scene .stillBox{width:100%}}</style><style>#scene:has(.yi){padding:16px 3vw}
+.yiTop,.yiIntro,.yiPlay,.yiDots{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.yiTop{justify-content:space-between;color:#e8b778;letter-spacing:.09em}
+#scene .yi h2{font-size:clamp(29px,3vw,56px);margin:8px 0 18px}
+.yiGrid{display:grid;grid-template-columns:40% 1fr;gap:5%;align-items:center}
+.yiIntro{color:#e8b778;margin-bottom:10px}
+.hex{display:grid;gap:3px;width:34px}.hex i{height:3px;background:#e8b778}.hex .h0{background:linear-gradient(to right,#e8b778 43%,transparent 43% 57%,#e8b778 57%)}
+#show #scene .yiWord{width:100%;display:grid;grid-template-columns:auto 1fr auto;text-align:left;gap:1em;padding:9px 2px;border:0;border-top:1px solid #dcb97c44;border-radius:0;background:none}
+.yiWord em{font:14px monospace;color:#d8b377}.yiWord strong{font:bold clamp(20px,1.75vw,34px) var(--title);color:#ffebc6}
+#show #scene .yiWord:is(.now,:hover),#yiIndex button.now{background:#96611c66}
+.yiTexts b,#yiNow,#yiIndex a{color:#ecc384}.yiTexts b:nth-of-type(2),#yiIndex .yiRead{color:#84ced3}
+#scene .yiTexts p{margin:5px 0 12px;line-height:1.65;color:#dce4ea}
+.yiTip{border-left:2px solid #e8b778;padding:6px 14px;color:#ffe5bc;background:#e8b7780c;font-size:clamp(16px,1.27vw,22px);line-height:1.6;margin:16px 0 12px}
+#show .yi button{padding:7px 12px}
+#show .yi button[hidden]{display:none}
+.yiDots{margin-top:16px;gap:4px}
+#show .yiDots button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#adbaca}
+#show .yiDots .on{color:#ffda9a;border-color:currentColor}
+#yiIndex{width:min(790px,95vw);max-height:85svh;overflow:auto;background:#111a23;color:#e6edf2}
+#yiIndex .row{position:sticky;top:0;background:#111a23;padding:12px;display:flex;justify-content:space-between;align-items:center}
+#yiIndex h2{font-size:21px;margin:0}.yiBody{padding:0 18px 22px}.yiBody article{border-top:1px solid #ffffff30;padding:15px 0}.yiBody p{line-height:1.7;margin:6px 0}.yiBody button{color:#ffdc9c;font-size:18px}
+@media(max-width:800px){.yiGrid{grid-template-columns:1fr;gap:18px}.yiTop,.yiPlay{gap:6px}#show .yi button{padding:8px;font-size:14px}#show #scene .yiWord{gap:6px}.yiWord small{font-size:12px}#scene:has(.yi){padding:16px 8px}}
+</style><div id="show"><div id="topline"><b>影之刃零　/　听析</b><small class="tip">含终章剧透</small><button id="startSong" class="end">全曲听析</button><button id="sendQR">扫码</button><button id="full">全屏</button></div><div id="scene"></div><div id="slot"></div><div id="pages"><button id="backPage">← 上一幕</button><div id="pips"></div><button id="forward" class="cta">下一幕 →</button></div></div>
+<dialog id="screenPop"><h2 id="qrTitle"></h2><div id="code"></div><p id="qrInfo"></p><p><a id="qrTarget" target="_blank" rel="noopener"></a></p><p><button id="siteLink" style="color:#e8b778">设置课堂网址</button> <button id="quitQr">关闭</button></p></dialog>
+<style>#scene .storygrid{display:grid;grid-template-columns:1fr 1.18fr;align-items:center;gap:4vw}
+#scene .storygrid h2{font-size:clamp(32px,3.4vw,55px);text-wrap:pretty}
+#scene .storygrid p{font-size:clamp(17px,1.35vw,23px);margin:0 0 1em;line-height:1.83}
+#scene figure{margin:0;min-width:0}#scene figure .photo{width:100%;padding:0;overflow:hidden;cursor:zoom-in}
+#scene figure img{width:100%;display:block}#scene figcaption a{font-size:12px;padding:3px 0;border:0;color:#abbccc}
+#scene blockquote{margin:18px 0 0;border-left:2px solid #e8b778;padding:4px 0 4px 15px;color:#f3c995;font: bold clamp(18px,1.6vw,26px)/1.5 var(--title)}
+#scene .panelArt{position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden}
+#light{width:min(95vw,1500px);text-align:center}#light img{display:block;width:100%;max-height:76vh;object-fit:contain}#scene .coverShot{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:-2}#scene:has(.coverShot):before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101722fa,#101722aa 45%,transparent 83%)}#scene .narrow .line:last-child button{font-size:12px;color:#b8c6d1;padding:4px 8px}#show [hidden]{display:none!important}
+@media(max-width:830px){#scene .storygrid{grid-template-columns:1fr;gap:4px}#scene .storygrid p{font-size:16px}#scene .storygrid h2{font-size:29px}#scene .coverShot{opacity:.45}#scene .storygrid+.line{gap:6px}#scene .storygrid+.line button{font-size:13px}}
+@media(min-width:950px) and (max-height:880px){#scene:has(.narrow){padding-block:16px}#scene .big{font-size:min(8vw,13vh)}#scene .narrow h2:not(.big){font-size:min(4vw,6.5vh)}#scene .narrow .line{margin-top:12px}}
+</style><main>
+<header><div class="brand"><svg class="seal" viewBox="0 0 44 50"><path d="M3 3L41 2 40 47 2 48ZM6 7H37V43H6Z" stroke-width="1"/><path d="M10 13L31 35M10 12l6 3 16 19m-5 3 7-7m-3 5 4 4M34 12 13 35m21-23-7 4-14 18m-3-4 7 7m-4-2-4 4M22 10v5"/></svg><h1>赤黑断龙</h1><div class="credit">影之刃零 · 决战曲<br>薄彩生　八点四十八</div></div><select class="right" id="mode" aria-label="听音模式" title="听两侧会减弱中央声音，听低频保留鼓与低音"><option value="0">原声</option><option value="1">听两侧</option><option value="2">听低频</option></select><button id="guide">读谱说明</button><button id="screen" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg> <span class="wide">全屏</span></button></header>
+<div class="row" style="flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line)"><button id="load" style="color:var(--gold);border-color:var(--gold)">选择本机音频</button><input type="file" id="file" hidden accept="audio/*,.m4a"><span id="msg" class="caption" role="status">默认静音走谱，点击播放跟听。选取本机专辑音频可出声，文件不会上传。</span></div><div class="bar"><span id="num"></span><button id="section" title="选择段落"></button><div class="right legend"><strong></strong>前景<strong class="weak"></strong><span>衬底</span><b>？</b>听辨推测</div></div>
+<div class="score"><div id="names"></div><div class="plot"><canvas id="score"></canvas><input type="range" id="scrub" min="0" max="273.84" step=".01" aria-label="拖动浏览局部声部谱"></div></div>
+<div class="controls"><button id="prev" title="上一听点（←）" aria-label="上一听点"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 8 12l11 7Z"/></svg></button><button id="play" aria-label="播放"></button><button id="next" title="下一听点（→）" aria-label="下一听点"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7L5 19Z"/></svg></button><div class="stamp"><b id="time">00:00</b> / 04:34</div><div class="wave"><canvas id="wav"></canvas><input id="seek" type="range" min="0" max="273.84" value="0" step=".01" aria-label="全曲定位"></div><button aria-pressed="false" id="loop" title="循环当前听点"><svg viewBox="0 0 24 24"><path d="m15 2 4 4-4 4M19 6H7q-4 0-4 6M9 22l-4-4 4-4m-4 4h12q4 0 4-6"/></svg> 循环</button><select id="rate" aria-label="播放速度"><option value="0.65">0.65×</option><option value="0.8">0.8×</option><option value="1" selected>1.0×</option></select></div>
+<div id="error" hidden>无法播放所选文件，请重新选择浏览器支持的音频。</div>
+<div class="row subs"><div><div class="cap"><span>听辨</span><p id="listen"></p></div><div class="cap story"><span>联想</span><p id="story"></p></div></div><button class="right" id="notes">乐理细读 ＋</button></div>
+<div class="mini" id="keys"><span class="caption">对照回听　</span></div>
+<footer><span>专辑版 · 含终章剧透　／　点左侧声部名，可查看辨认方法与回听位置。</span><span class="wide">空格 播放或暂停　　← → 切换听点　　L 循环</span></footer></main>
+<dialog id="popup"><div class="row"><h2 id="heading"></h2><button id="close" aria-label="关闭" class="right">✕</button></div><div id="body"></div></dialog><audio id="music" preload="auto"></audio>
+<script>
+const [C,G,D,W]=[[[0,"先听一声向下坠的响动","开头有近一秒空白。约 00:00.98，一声尖响猛地窜起来，带着粗糙的尾巴往下滑。最后一截低响还在，清亮的短音已经出现。","连续滑动和毛边让我联想到处理过的电吉他。音效、采样也能做出这种轮廓，无法凭这一声认定具体奏法。","一开场像有东西从耳边掠过去，接下来安静的几秒反而让人竖起耳朵。","滑动高音 / 失真低响","起音与余音","尖锐的起音先声夺人，低沉的余响却与下一声清音相接。"],[4.72,"先记住低音，稍后还会遇到它","清楚的拨击声一颗一颗分开。低处停一阵，约 00:07.32 和 00:09.93 连下两级。高处有个铃亮的声音反复弹起。","低处显眼的频率从约 147 Hz 到 131 Hz，再到 117 Hz，接近 D、C、降 B。音头有拨弦感，也有键盘般的规整度，琴种待定。","短音之间能听见余响，开场那一下的压迫感暂时退开。","低音拨击 / 高音分解音型","音区","高处的短音反复回旋，低处的音高变化勾勒出另一条线。"],[9.93,"低音往下，高音仍挂在那里","低音到了这轮较低的位置。留意高处还有清脆的重复音。到 00:12.54 左右，低处回升，00:13.2 前后又冒出一个明亮的新音。","这一轮低处可简记为 D–C–降 B–C。最后能同时找到接近 C、E、降 B 的成分，有 C 属七和弦的色彩。泛音也会占据同样的位置，和弦标记暂留作候选。","最后一步回头，听上去像在等下一圈。","低音拨击 / 持续高音 / 亮拨弦","低音走向","低音的移动能改变和声色彩，单凭它还难以确定完整和弦。"],[15.15,"清淡的开头突然有了重量","低鼓、清脆的反拍和金属碎响一齐进来。还能听到刚才的低拨音，其上又有更亮、更快的弹拨声反复折返。","与 00:04.72 对齐，这里起音更密。两段的平均信号电平相差约 8 dB。拍速仍能接上，冲击力同时来自音量、音色和音符密度。","像刚才在心里默数的拍子突然被整队人踩出来了。","亮拨弦 / 低音 / 鼓组 / 镲","节奏细分","同一拍里容纳更多次击打，乐曲便有了加速的听感。"],[20.37,"同一串短音，为什么听起来有弹性？","高处几下很亮的音常常挨在一起，然后稍微让开。下面低鼓在缝里补上。接近 00:25.4，有一声很短的气响。","将短音放在次要拍位，或让它延续越过重拍，会让规则的脉冲产生错落感。那声气响可能是人声起唱前的吸气。","我开始等下一次空隙会被谁填上。","拨弦音型 / 低鼓 / 金属敲击","重音","短音偏离鼓的重拍，两个声部因而各有轻重。"],[25.55,"人声开口，拨弦仍在原处","粗糙的声音把几个字拉开，字与字之间还能听到亮短音。约 00:29 至 00:32，伴奏有几秒特别清晰。","人声以噪声感和辅音抢到前面。按“听两侧”重放，中央的粗声减弱，原先的弹拨轮廓更容易跟住。","刚才像伴奏的细节，忽然成了回应人声的一句话。","粗声主唱 / 弹拨 / 密鼓 / 失真层","音色","嗓音的粗粝与击弦的清脆相隔甚远，两者重叠时仍易分辨。"],[32.01,"短字落在鼓点之间","这一句开头像是分开敲出的几下，后面才拖开。句尾一松，快速连续的低鼓和上面的短音又露出来。","咬字的起音很硬，已经能和鼓共同标出节奏。底部的密击有双踩听感，仅凭成品无法区分脚法、触发器和编程。","前一句的粗声像拉开的长线，这一句有一下下凿进去的感觉。","粗声短句 / 连续低鼓 / 拨弦","时值","字音收短，伴奏便从人声的缝隙里显露出来。"],[36.02,"最后几个字越挤越近","先有拉长的声音，随后字头密起来，约 00:44.8 再拉出一条长长的粗声。下面高速扑动的节奏没有停。","先疏后密再延长，声音在一个约 10.43 秒的周期内改变了分组。句尾延长，给下一条旋律留下叠入的机会。","从这里开始，我的注意力从每一个字转向那口一直没断的气。","粗声主唱 / 高频拨弦 / 低鼓 / 镲","乐句","一连串短促的字音，至末字才延长，歌声由此有了句读。"],[46.45,"上一口气还在，高音已经唱起来了","粗声尾巴和新来的高音短暂重叠。高音明亮，略带鼻音，连着向上挑再回落，下面的重击明显拉开了间隔。","长音有弓弦摩擦感和连续滑动，很像胡琴类领奏。两侧能听到更厚的持续音。具体是几轨、哪种琴，无法单凭混音点名。","刚才那些字突然有了旋律上的回答。","胡琴感主奏 / 弦乐感铺底 / 粗声尾音 / 鼓镲","声部交接","前一句尚未落定，后一句已然开始，两种音色短暂相叠。"],[52.32,"一个音在晃，一串音在爬","先听这一记停住的高音，再听 00:53.61 之后几步很快的上挑。前者围绕一个高度打转，后者换了几个落点。","前一种起伏接近揉弦，后一种包含快速换音和短促的滑动。频谱能看到移动的音高，手上的具体动作仍需演奏画面。","同一条线里既有停顿，也有突然的冲劲。","弓弦感领奏 / 持续和声 / 鼓","揉弦与滑音","揉弦在一个音的周围波动，滑音则连续移向另一个音。"],[56.89,"两次起句，相隔约十秒半","对照 00:46.45。先是高音往下靠，随后一段长音细细发颤。00:57.60 到 00:58.75，长音内部的小波动格外清楚。","这两遍起点相隔约 10.44 秒。局部谱峰围着 A4 一带往返。别把每次抖动都数成新的音符。","第二遍还没走到句尾，耳朵已经在期待那个拐弯。","弓弦感主奏 / 宽弦乐层 / 低鼓","变奏","保留原有的旋律轮廓，改变局部奏法，熟悉的乐句便有了新意。"],[62.75,"前半句相似，末端分了路","这里的延长和 01:04.05 的上挑，能跟 00:52.32、00:53.61 对上。到了 01:06.7 附近，高音向上冲，鼓声填进来。","对照 00:56.2 附近向下收的第一遍。第二遍改了落点，鼓又把下一段的密度提早带进来。","第一遍兜了个圈，第二遍直接冲了出去。","高音主奏 / 鼓花 / 厚和声","音色交接","弓弦的滑奏与电吉他的推弦都能连续改变音高，旋律因而得以相接。"],[67.32,"低音换了方向，高音还在往下弯","低处出现紧密的短音。上面一条带毛边的高音继续拉高，再往下弯，过了几秒才让开。","低中声部开始反复从 D 一带走向 F、G。上层有失真电吉他感，下层有短弓感。两者短暂重叠，确切交接点难分。","前景还没收住，底下已经换了步子。","失真高音 / 低弦感短奏 / 低音 / 鼓","反向进行","两条旋律向相反方向移动，彼此的距离随之改变。"],[72.54,"低处也能哼出一条线","试着忽略每一下短促的敲击，听整片低音的重心。到 01:15.15 附近，又有相邻的两个音来回挨着。","两侧的低中频从 G 附近走到 A 和降 B 一带。把它和开头 D–C–降 B–C 的下行再折返比较，可以听出两种伴奏路线。","低音一步步抬起来，让我觉得这句还要往前走。","弦乐感短音 / 低音 / 细密敲击","半音","钢琴上相邻两键之间的距离，白键与黑键都算在内。"],[77.76,"把脚留在原来的速度上","低声部从熟悉的位置重新起步。每隔约 0.65 秒点一次头，两次点头之间还能听到好几下细小的起音。","不少相邻起音相隔约 0.16 秒。按每分钟 92 拍理解，这相当于把一拍分成四格。短音型不断重复，重音却有变化。","大拍稳住了，细节却跑得很快。","低音型 / 弦乐感短奏 / 鼓","固定音型","短小的节奏或旋律反复出现，成为其他声部的依托。"],[85.58,"鼓把下一句叫了出来","听这里和 01:15.15 的区别。更亮的连续敲击、镲声和粗糙的低音依次往前挤，原先均匀的短音被盖住了。","两处处于相近的循环位置。第二次加入明显的过门，把注意力引向下一句的起点。","像吸进最后一口气，接下来就要放开。","鼓花 / 镲 / 失真层 / 低音","过门","段落交界处的短小乐句，承接前句，也预示新的声部。"],[88.19,"一片元音把短音连成长线","先有重击，随即一片近似“啦”的开口音涌上来。约 01:28.84 起，能跟着上行几步再折回。低处的短音仍在。","显眼的音高依次靠近 D、E、F、G，又回到 F、E。人声感的厚层和亮旋律重叠，曲目列有合唱署名，录音中的分组和叠录方式未知。","前面需要追着听的节奏，在这里有了一条很容易跟唱的线。","齐唱感人声 / 高旋律 / 低音短奏 / 鼓镲","级进","旋律沿音阶逐级移动，合唱的起伏因而平缓而连贯。"],[93.41,"同时听到两种速度","人声把元音拖长，低鼓还在细密地跑。切到“听两侧”，成片的元音和铺开的和声更容易分辨。","长音跨过好几个鼓点，两条线有不同的节奏密度，却能在同一个大拍上换气。","开阔感来自上方那条线终于有时间伸展。","长元音 / 低鼓 / 失真和声","织体","各声部交织的方式。绵长的人声与短促的鼓点，使同一瞬间有了两种速度感。"],[98.63,"第二遍，抓住人声上方那根细线","熟悉的起势又来了。这一遍更容易听见一条亮而细、会弯动的高音穿过厚厚的元音。","旋律有时和人声靠得很近，有时又分开。高频也可能是同一个音的泛音，暂不认定全程都有独立的八度加倍。","跟唱一遍后，耳朵就有余力去追那根细线了。","齐唱感人声 / 高音线 / 鼓与低音","加倍","不同声部同奏一条旋律可增厚音色，细微的偏离又使各自的声音浮现。"],[103.85,"在齐唱的尽头数四拍","高音在上方来回转，到 01:46.46 附近拉宽。约 01:48.93，下一种有人声辅音的粗响开始冒出来。","以 01:38.63 为起点数 16 拍，下一轮约在 01:49.06。粗声只早了约 0.13 秒，接近一个细分。这个量级不足以证明刻意抢拍。","这次交接很紧，上一句的气息和新字头几乎贴在一起。","人声延音 / 高音线 / 低鼓","段落衔接","下一句的字头可以先于伴奏的变化，预示新段落。"],[109.06,"声音突然有了清楚的字头","粗粝的人声靠到了前面，几次发声之间留着空隙。留意空隙里，高处仍有一条细而清晰的音高线。","带噪声的粗声和有稳定音高的声部同时存在。持续旋律帮助听者在强烈的咬字中保持音高方向。具体发声方法待定。","像有人从齐唱的人群里走出来，单独对你开口。","粗声主唱 / 高音持续线 / 低音型 / 鼓","音高与噪声","黑嗓中粗糙的气声与较稳定的音高可以同时存在。"],[114.28,"听字缝里的回应","一记粗声拉长之后，明亮的高音继续盘旋。切换“听两侧”，还能听到旁边拖长的声音。","高声部填进字与字的空隙，形成应答感。差分里也会留下混响和延迟，不能据此数出几位歌手。","主唱越像在喊，那条仍可哼唱的线就越让人揪心。","粗声主唱 / 高音回应 / 持续和声","应答","一个声部在另一声部的停顿间接续，形成问答般的结构。"],[119.36,"字突然多了，拍子还稳得住吗","分得很开的长喊变成一串短字。继续按原来的速度点头，底下的重音仍然大致对得上。","约 01:59.5，低音又从相似位置出发。辅音频繁出现，承担了一部分打击乐的作用。","气口变小，紧张感一下子升高。","密集咬字 / 高音线 / 鼓 / 低音","节奏密度","每拍容纳的字数增多，听来愈发急切，拍速仍可保持不变。"],[125.36,"声部开始分头走","粗声仍一字一顿，高处另有更连贯的旋律。约 02:08，字与字的间隙开始拉开。","一条线靠起音切分时间，另一条线用较稳定的音高把时间连起来。两条线的起落不完全同步。","像在快跑时听见远处有人拖着长腔。","粗声短句 / 高音旋律 / 低鼓","连与断","持续的高音与清楚分开的字头，使两个声部各有呼吸。"],[129.93,"拨弦回来时，粗声还没退","一串字收成一口长气。先听 02:15.15 附近露出来的拨音，再回到这里。人声下面已经有相似的短音在闪。","和 00:04.72 的低音对比，D、C、降 B、C 这条路线重新可辨。两处起点相隔约 125.21 秒。这里把回归藏在上一句的延音里。","我第一次是在人声消失时才听出回归，第二次却能早几秒认出来。","粗声延音 / 低音拨击 / 鼓 / 短弦音","段落重叠","上一句人声尚未收尾，下一段的伴奏已先行进入。"],[135.15,"这次能听清短音的尾巴了","粗声收住，低鼓、干净的拨弦和几记更厚的短音留在前面。约 02:18，像一小组声音一起切进来，又一起停。","这正处在低音走到降 B 再回到 C 的位置。短而厚的音有弦乐齐奏感。和 00:09.93 比较，同一个低音转折多了更重的节奏层。","像把厚幕掀开了一角，底下仍然有人在跑。","拨弦 / 低鼓 / 弦乐感短击","衰减","击弦后音量逐渐减弱，余音长短影响相邻两音之间的空隙。"],[140.37,"把这次开口和第一次放在一起","先是一声粗声，随后冒出一串亮的弹拨回应。人声再次进入时，身后还能听见快速短音。","与 00:25.55 的第一句比较，粗声和拨弦的角色很相近。现在较厚的短奏也参与填空，像几组声音轮流插话。","第一轮有冲撞感，这一轮我更容易听见问答。","粗声 / 明亮拨弦 / 短弓感音型 / 鼓","再现","开篇的音型重返耳畔，与此刻的唱词相遇，含义也随之改变。"],[145.58,"低声部重复，嘴里的节奏在改写","短促的字一组一组敲出来，中间能听见气息和拨音。约 02:29.9，字头突然靠得更紧。","对照 02:15.15，那一排底层短音的间距和音色仍很像。把注意力固定在它上面，就能发现主唱每次切入的位置不同。","下面越规整，越能感觉到上面的人在用力换气。","粗声主唱 / 连续拨弦 / 低鼓","节奏对位","声部共享基本拍点，重音与停顿却可各自安排。"],[150.8,"短字推向一条越来越长的尾音","密集的咬字铺在拍点上，随后发声拉长，约 02:36 起一条高而亮的声线逐渐显出来。","从多次短起音转为少数长音，伴奏仍持续运动。高声部在尾音附近接过注意力，和 00:46.45 的交接有亲缘感。","我以为马上又会听见那段拉弦旋律。","粗声主唱 / 高音线 / 细碎拨弦 / 鼓","听觉预期","连串短音使人期待下一次起音，突然延长的一声因而格外醒目。"],[156.02,"长音之后，熟悉的鼓点突然让开","粗声越拖越高，亮短音在末尾多跑了几下。约 02:41.2，能跟着数的那排声音一起消退。","到这里，前面低声部的一轮刚好走完。后面的过渡占了约 5.22 秒，相当于先前八拍的长度。","前面挤得这么满，腾出这几秒格外醒目。","粗声尾音 / 高音装饰 / 鼓组","留白","人声停顿并不意味着全曲静止，其他声部仍在推进。"],[161.23,"这五秒，试着在心里继续打拍","连续的噪声从低处向上卷，约 02:43.8 有一次重击。随后只露出一个很亮的高音，粗糙的滑动声又从后面升起来。","用前面的速度默数八拍，到 02:46.45 左右正好能接上齐奏。中间有扫频和反向音效的听感，具体制作方式无法确认。","这一刻像把脚下的地面抽走，重拍落回来时特别有分量。","扫动噪声 / 低频冲击 / 孤立高音 / 失真滑音","隐含拍点","按每分钟约 92 拍估算，八拍约为 5.2 秒。鼓声隐去，脉动仍可在心中延续。"],[166.45,"记得刚才那句“啦”吗？","重击上方还有一条尖亮的弯音。随后成片人声再次沿台阶上行，然后回折。对照 01:28.19，嘴很容易跟上同一段。","两段开头相隔约 78.26 秒，约合 120 拍。第一遍从鼓花接过来，这一遍由短暂悬空的高音引回。换了进入方式，旋律仍然好认。","这一遍的冲击力，有一部分来自前面没敲出来的那几拍。","齐唱感人声 / 弓弦感高音 / 失真层 / 鼓","主题","反复出现、易于辨认的旋律，可以把相隔甚远的段落联系起来。"],[171.67,"用低音检查，旋律有没有换调","人声到高处以后往回落，低处仍在几步之间挪动。约 02:54.28，又听到临近的两个低音。","和 01:33.41 一起听，低音仍经过 G、A、降 B 附近，旋律也有相似的落点。暂时没有充分理由说这次整体升了调。","感觉更高、更亮，可能是上方的音色比之前更突出。","齐唱 / 高音旋律 / 低音 / 鼓","声部走向","合唱下行与低音上行同时发生，两个声部渐渐靠近。"],[176.89,"第二轮的末端，多等一会儿","人声再次从熟悉的位置起步。句尾越来越长，高而细的声音沿着它向上攀，到约 03:07 仍未退开。","第一次走完两轮就进入带字的粗声。这里多留出一大段给元音和高音线，改变了同一主题在全曲中的长度。","听到这里我才意识到，这回还不急着让那个人开口。","齐唱感人声 / 高音长线 / 低鼓 / 镲","乐句扩展","本可落定之处仍有延音，结束的时刻便被推迟。"],[187.32,"从一串台阶换成一大片长音","这次开头在同一个高度停留得更久，再向下挪。人声的元音张得很开，尖亮的旋律在其上穿行。","上方不再照搬 02:46 那个短短的上行轮廓。前两拍的强峰集中在 A 一带，随后到 G 附近。低处仍能跟住前面的周期。","刚才像许多人一起向前走，这里像他们一起抬起头。","开口长元音 / 高位旋律 / 低弦感节奏 / 鼓","旋律轮廓","上行积聚动势，长音将这股动势悬在半空。"],[192.54,"高音在长元音的空隙里加花","厚声保持着较慢的起伏，上方一条细线突然连续拐弯。约 03:15 至 03:18，这条线特别容易单独跟住。","短而快的装饰音叠在持续音上，前景的活动量增加。发亮的毛边既有失真吉他感，也有弓弦感，个别音难以归属。","像听见有人从整齐的队伍中临时唱出自己的句子。","高音装饰 / 持续人声 / 失真层 / 鼓镲","加花","在主干音附近添入短小的音，使延展的旋律多一层流动。"],[197.76,"换个方向听，找下面那片人声","高音继续向上冲，底下的元音却有自己的起落。约 03:23 后，高位长音和较低的声音一前一后变得突出。","把左右共有成分削弱后，宽阔的人声层仍在。这里可以听作两个旋律层次，暂时无法严谨地写成逐音对位谱。","线条拉开，声音挤得很满，却还能分出远近。","高位主奏 / 宽人声层 / 低音 / 鼓","前景与背景","高音容易吸引注意，低声部的变化往往先于听觉重心的转移。"],[208.19,"第三次回来，先听最低的那声“啦”","一片更厚、更低的人声感音色突然靠前。亮而跳动的拨音又清楚起来，后面还有平滑的高音。","与 01:28.19、02:46.45 对照，仍能哼出熟悉的节奏和折返。低位置的加厚与上方细线形成更大的音区跨度。不能据此确定歌手性别或人数。","这一轮低处的声音给我一种很多人终于一起开口的感觉。","低位齐唱 / 亮拨弦 / 高音长线 / 鼓","音区","相似的旋律移至低处或加入低声部，整体音色便更为厚重。"],[213.41,"长音下面，开头那种颗粒又回来了","长长的元音下，仍能听见一颗颗带硬边的亮声。试着只跟那层短音，再回到 00:15.15。","两处弹拨感节奏的起音相似。左右差分里也保留着这层声音。相似性支持材料回用，无法确定是否直接复用了同一条录音。","追着最细小的声音听，开头和这里会突然连起来。","拨弦感短音 / 齐唱 / 高音装饰 / 低鼓","音色记忆","先前听过的音色再度出现，能唤起对早先段落的记忆。"],[218.63,"听合唱怎么给下一种声音留位置","新一轮低处齐唱重复，约 03:44 到 03:49，高音拖得更开，伴奏仍在原有节拍上奔跑。","同样两轮之后，第一次转入粗声，第二次展开长元音。这一次两层将会相遇。","这像一句还没说完的话，熟悉的起势把期待留到了下一拍。","齐唱 / 弓弦感高音 / 鼓镲 / 短音型","段落功能","重复的旋律也能为新声部提供背景，令前后两段彼此贯通。"],[229.06,"这一次，带字和不带字的声音同时唱","靠前的粗声开始一字一顿。注意每个字的后面，圆而厚的“啦”仍在起落，亮拨音也没停。","对照 01:49.06。早先的粗声段更容易听见字与高音轮流让位，结尾能连续追踪字头和齐唱两条线。立体声差分可帮助辨认。","这是我最想反复听的一处。此前轮流站到前面的两种声音，终于能同时跟住。","粗声主唱 / 元音齐唱 / 拨弦 / 低音与鼓","叠置","带词的主唱与无词的合唱同时进行，两条旋律都保有各自的轮廓。"],[234.28,"别只听最响的字，试着跟唱后面","每个字的长度不一样，背后较圆的人声仍按它自己的节奏换音。约 03:57，亮短音短暂冒出来。","辅音给出许多清楚的边界，元音却横跨边界。两个声部对时间的划分不同，所以即使音色很厚也有机会分开听。","前面像有人在讲，后面像有人不停接唱。","粗声短句 / 齐唱 / 持续和声 / 细碎拨音","听觉分组","相近的音色与连续的音高，帮助听者在重叠的声音中追随同一条线。"],[239.5,"最满的一段，有没有真的更响？","粗声越来越密，背后的齐唱还在。约 04:04，字开始拉长，顶部那条明亮的线变得更突出。","把 03:49 起的十秒和 01:28 起的十秒比较，整体平均电平很接近。这里的复杂感可以由同时出现的声部数量和起音差异解释。","我觉得这里比第一次齐唱更紧张，即使两段的音量相当接近。","粗声主唱 / 齐唱 / 弓弦感主奏 / 鼓镲","响度","声部增多会改变听觉上的饱满程度，音量峰值却未必随之升高。"],[244.72,"听清最后一次交棒","粗声的长字逐渐退下，先前埋在后面的元音和高音变清楚。接近 04:10，高处忽然跑出一串很快的转折。","通过延长人声、缩短高声部的换音间隔，旋律的重心转向上方。短短几秒完成了从咬字到器乐感线条的交接。","越到最后，越像一口气悬在高处。","人声尾音 / 齐唱 / 高音快句 / 鼓","节奏反差","主唱趋缓，伴奏仍然密集，安宁的愿景与未息的战意并存。"],[249.93,"乐句已经跑到头，还多出了几拍","高音快速抖动、上挑，约 04:12.41 被一次重击截断。跟着前面的大拍数，最后这一小截接近四拍。","从 03:49.06 算，两个 16 拍循环约在 04:09.93 走完。到重击还留有约 2.5 秒，给高音单独收尾。","这段延长让我迟了一拍才敢松气。","高音急奏 / 失真层 / 齐奏重击","句尾延长","末尾的快速音群推迟了齐奏的落点，收束因而更有分量。"],[252.41,"先别停，听完这三秒","整个合奏忽然停住，响声向远处散开。到 04:15.53 左右，低处又落下一记很重的声音。","两击相隔约 3.12 秒。中间仍能测到连续衰减的残响，不能写成整整三秒静音。","第一次听到这里，我以为曲子已经结束。第二下让结尾重新有了重量。","重击 / 空间残响 / 低频再入","残响","声源停止后，反射声仍可短暂留存。两击之间，前一声的尾音尚在。"],[255.53,"最后十几秒，听低音怎样慢慢变薄","这一击后没有新的清楚乐句。粗糙的低声一直拖着，中间还能听到细小的起伏，最后才埋进安静里。","04:19 到 04:26 能测到约 74、110、147、220 Hz 的成分，与 D、A 相合，也可能共享更低的基频。无法由此判定完整大小和弦。","开头是粗糙的滑响突然闯入，最后是相近的质地一点一点远去。我把它听成一对首尾呼应。","失真低音 / 延音 / 混响尾部","泛音","一个乐音除基音外还含有更高的频率成分。各成分消退的快慢，也会改变余音的色彩。"]],[[0,"引子 · 滑落与拨弦","先有滑动的噪声，接着低音走出四步。"],[15.15,"A · 鼓与粗声","短音型加密，两轮粗声由疏到密。"],[46.45,"B · 弓弦长句","尖亮的长线越过粗声的尾巴，两遍末端分开。"],[67.32,"C · 低音换路","低处由下行转为上行，短音在前景跑了两轮。"],[88.19,"D · 齐唱初现","成片元音唱出一条有清楚台阶的旋律。"],[109.06,"E · 字头接管","粗声从长喊变成急促短句，音高线仍在。"],[129.93,"A′ · 拨弦回来","粗声先拖长再松开，拨弦和短弓重新露面。"],[161.23,"间奏 · 气浪","均匀脉冲被遮住，扫频般的声音和孤立高音相接。"],[166.45,"D′ · 齐唱再入","熟悉的上行和回折重现，高音继续穿过句尾。"],[187.32,"F · 旋律展宽","更长的元音和高位弯音展开，低音路线仍熟悉。"],[208.19,"D″ · 低声加入","低处的齐唱感变得突出，亮短音重新可辨。"],[229.06,"合流 · 两种人声","带字的粗声压进元音长线，之后让给快速高音。"],[252.41,"尾声 · 两次落点","第一次重击后还有约三秒的残响和第二击。"]],[["高音骤起，沿一道弧线下坠。","雨夜，双刃交错。此后一人闭心，一人以毒续命。"],["低音自 D 音逐级下行。","演武场上，左殇早已熟知魂的步法。"],["低音沉至谷底，高处仍有清响。","一步折返，胜负又悬而未决。"],["鼓组切入，先前的短音依然清晰。","旧日切磋的招式，如今已有了生死之重。"],["高处的短音与低鼓交错落下。","若以扬琴写左殇，声声落处，恰如棋子。"],["黑嗓字间留隙，清亮的击弦声穿行其间。","落子的是左殇，发出长啸的，或许是龙氏的血脉。"],["密集的字头渐疏，低鼓显露。","《需》言等待。左殇所等的，是对手自行入局。"],["字头渐密，句尾舒展。","《乾》言朝夕戒惧。善察人心的左殇，可曾自省？"],["黑嗓余音未尽，弓弦声已起。","魂的回应，先于对手的收势。"],["长音微颤，继而拾级上行。","魂以余生换得七情。弦上微颤，犹有心跳。"],["乐句重现，长音的起伏略有变化。","魔渊从儿子的刀法里，读到自己缺席的年月。"],["高音渐染失真，滑音仍连绵不断。","父亲的招式，已化入魂的刀法。"],["高声部下弯，低声部逆向上行。","五座龙柱，五度相逢。魂渐能驾驭血脉之力。"],["低音继续上行，句末徘徊于相邻音之间。","魔渊留给儿子的，还有与这份力量共处的分寸。"],["上行音型重现，拍点渐趋鲜明。","父子过招，力道的收放亦是传承。"],["镲声与鼓点连缀，短促的弦声渐隐。","刀锋未落，少年时的故人已在眼前。"],["重击之后，无词合唱上行而复返。","竹林深处，胜负只关乎明日的一场再会。"],["合唱舒展，低鼓依旧急促。","歌声里仍是少年，鼓声里已见杀机。"],["合唱之上，浮现一线弯转的高音。","众声之中，仍可辨出一人的身影。"],["高音渐宽，句末隐现齿音。","当年所争唯有胜负，如今却要问为何而战。"],["黑嗓再入，字间仍有细长的高音。","“出自穴”先至。“需于血”尚在三十余秒之后。"],["主唱换气，高处传来应声。","左殇欲救苍生。魂所见的，却是已经付出的代价。"],["字音骤密，鼓的基本脉动未变。","存亡之忧尚在耳畔，龙已自田野跃向深渊。"],["高音绵延，黑嗓逐字顿开。","飞龙在天，旧日的琴声却将归来。"],["黑嗓长吟，开篇的低音悄然折返。","左殇已登高处，乐曲却重回原点。"],["黑嗓暂歇，短音的衰减渐可分辨。","棋局未终，落子如故。"],["长啸过后，亮音填入空隙。","“需于血”至此方现。脱险在先，代价在后。"],["短音与黑嗓同拍，句读各异。","左殇与龙氏血脉，仍有难以相合之处。"],["字声由密转疏，明亮的高音浮现。","飞龙之上，尚有“亢龙有悔”。"],["人声延长，琴音仍步步向前。","警言已至，执棋者仍未停手。"],["鼓声隐去，八拍之间余韵未绝。","双刃相抵，片刻之间，往事重临。"],["无词合唱再起，旋律依稀如旧。","故人重逢，仍能从一招一式认出彼此。"],["合唱回落，低音仍在上行。","故屋幻景中，脚下犹是当年的演武场。"],["第二轮句末，高音久久未歇。","若只求胜，左殇何必亲自赴这一场旧约？"],["旋律逐级攀升，悬于高处。","左殇欲立于众人之上，独力平息世间的灾厄。"],["长音之上，短促的装饰音回旋。","周密的布局里，仍有一招出乎意料。"],["高音继续攀升，低处渐有应和。","旧曲将归，少年之声已染岁月。"],["低处的人声转厚，清亮的短音重现。","故地如昨，歌声里却已过了许多年。"],["绵长的元音之下，短音颗粒分明。","昔日同伴与眼前强敌，身影渐合。"],["合唱铺展，长线延伸至黑嗓入场。","昔日争胜，今日所争，已是众人的来日。"],["黑嗓逐字唱出经文，无词合唱仍在延续。","一声论天地，一声犹在少年时。"],["黑嗓依字换气，合唱自有起伏。","“各正性命”响起，两道歌声也各循其道。"],["声部渐密，合唱仍清晰可辨。","此刻双刃相交，宛如雨夜重临。"],["末字延长，高处的旋律愈发清晰。","所愿皆是“万国咸宁”。故人可还能同归？"],["高音急转，继而众声齐落。","魂的最后一招，仍在左殇的推演之外。"],["第一击落下，余响未散。","始于少年时的比试，至此方分胜负。"],["第二声低响渐归沉寂。","无限煌心已在掌中。此后，魂将以何心度余生？"]],[0,0,0,0,0,0,0,73,74,76,96,93,95,97,95,97,98,104,97,98,101,103,108,99,99,101,106,106,109,110,106,96,98,106,116,108,85,56,44,39,49,45,48,65,49,41,57,44,43,67,56,47,55,46,45,55,53,45,41,47,52,45,60,61,50,46,55,45,48,54,49,42,54,41,52,57,57,55,50,56,50,55,60,62,59,62,57,58,61,64,60,62,58,57,61,54,50,47,48,56,57,64,63,54,50,57,57,57,63,62,55,65,63,130,127,116,85,126,118,117,127,106,98,126,116,118,111,81,116,114,120,116,104,100,111,125,119,112,94,108,122,111,120,118,87,114,117,116,117,96,116,114,126,119,118,86,120,120,114,128,100,109,127,115,115,124,79,123,114,119,115,105,106,109,122,116,114,87,119,129,115,120,116,93,123,117,118,124,86,155,135,160,150,160,142,155,157,131,151,144,130,159,159,138,155,145,150,152,125,149,144,152,162,135,151,146,134,154,148,149,149,133,150,133,136,142,147,119,142,129,139,146,129,143,140,124,139,140,136,136,162,137,161,150,126,158,146,137,153,141,152,142,136,147,144,141,151,135,153,156,132,143,157,137,150,156,128,146,136,143,141,129,144,139,130,140,141,125,141,148,139,153,155,137,159,135,145,156,136,159,152,141,157,152,137,147,146,150,158,151,133,151,132,146,160,134,149,139,147,148,128,156,150,136,146,144,143,159,148,153,157,142,145,157,140,148,155,134,149,142,132,143,130,143,151,140,154,149,143,160,157,148,157,158,147,165,161,167,193,160,156,142,161,170,158,145,121,147,165,174,145,148,188,176,164,154,148,164,132,132,104,118,166,139,137,128,149,154,129,145,131,151,160,159,142,120,141,142,135,141,100,144,145,136,129,93,133,132,150,131,122,147,161,133,120,126,154,148,95,102,115,100,147,157,140,111,136,143,154,107,102,97,138,97,101,151,154,149,147,139,161,155,154,144,111,139,150,165,137,145,166,169,159,140,136,164,142,141,114,119,181,158,156,114,140,150,129,145,141,156,158,155,142,127,149,141,146,141,116,146,146,136,137,105,123,99,101,140,113,144,158,116,119,117,143,117,123,136,126,105,143,136,141,155,183,180,179,169,160,137,162,123,142,152,190,145,157,182,171,170,150,163,154,168,155,142,134,154,162,142,141,145,146,174,162,161,144,152,162,163,163,154,135,155,147,156,155,128,167,149,163,157,155,159,159,159,165,148,153,136,166,165,161,149,128,163,148,160,156,150,132,136,172,148,158,133,159,162,144,169,160,145,154,139,158,150,126,160,150,161,145,147,176,151,142,182,163,147,138,157,154,175,150,125,136,139,161,149,125,139,144,167,143,160,135,141,158,138,146,157,130,159,144,154,148,124,167,144,144,152,138,153,162,169,167,153,132,142,165,133,150,148,132,157,149,142,145,148,142,126,141,121,123,131,126,145,117,131,138,124,150,141,140,174,175,126,169,169,174,164,183,168,172,177,178,165,162,177,180,169,169,169,183,174,177,195,171,179,178,177,173,176,154,175,168,168,160,174,160,177,170,159,150,144,175,175,167,164,154,167,171,163,165,165,138,167,177,175,169,161,138,144,150,173,173,162,185,167,163,168,171,146,166,176,178,172,157,171,174,169,162,178,170,171,161,161,164,151,160,177,174,173,170,152,169,177,170,174,162,164,164,165,176,176,142,172,161,174,175,163,162,161,167,156,154,159,170,191,167,154,153,159,184,154,155,165,150,173,167,157,166,161,154,160,178,177,184,157,169,146,163,177,180,146,177,163,173,169,160,147,181,176,174,174,149,168,173,183,164,171,162,162,177,164,156,157,171,178,179,177,201,174,180,162,169,161,128,146,143,158,147,171,180,174,185,168,166,135,157,178,167,190,160,139,160,151,152,137,136,130,162,134,139,146,105,170,156,158,159,155,151,164,167,173,175,155,153,148,146,142,149,146,143,177,166,151,151,164,175,166,151,125,151,152,151,162,163,127,157,162,152,145,139,103,183,178,171,173,168,175,174,167,169,144,140,151,149,156,168,163,138,174,160,176,167,146,173,181,175,176,167,151,152,161,149,155,156,159,162,155,157,156,149,168,163,170,172,135,150,169,175,155,156,135,157,159,152,155,144,150,191,174,187,175,161,170,170,163,152,149,156,162,172,167,158,167,166,158,161,157,141,150,187,174,147,158,150,157,133,156,153,143,152,142,136,135,141,141,134,138,141,149,150,128,153,151,149,144,120,165,148,165,134,136,119,142,154,136,138,137,104,157,120,145,145,108,136,133,141,131,113,129,114,124,123,126,128,119,136,111,138,143,129,136,129,140,121,90,168,146,138,116,118,137,131,155,125,124,133,115,183,161,143,156,134,145,132,145,135,110,150,126,120,136,132,152,125,144,146,148,157,146,156,157,158,150,116,165,151,164,130,126,107,134,148,137,138,133,116,177,154,158,166,147,155,135,162,153,130,155,134,152,155,137,151,142,166,144,158,162,146,148,150,152,139,112,177,151,148,126,128,144,126,152,130,133,143,147,150,153,151,135,150,154,141,169,163,130,159,134,153,141,128,163,143,150,157,148,161,148,151,166,151,145,133,164,159,172,154,131,135,143,146,138,139,139,147,160,144,138,146,150,154,153,155,134,116,144,125,142,151,167,144,125,141,155,168,133,136,134,137,140,141,141,165,124,150,144,131,162,154,146,147,122,124,141,87,73,93,101,112,116,125,127,141,126,125,127,120,132,136,125,142,145,147,152,170,146,122,123,139,139,130,127,102,106,125,143,153,142,143,143,148,145,172,228,242,195,169,167,173,165,163,176,157,170,181,182,185,182,187,189,181,180,183,172,191,165,164,169,160,133,176,175,171,167,157,158,163,160,165,147,154,157,175,168,167,144,165,162,160,177,166,167,167,175,166,164,163,174,182,175,164,175,177,178,179,166,178,164,176,185,187,175,163,158,167,175,178,176,139,170,160,165,170,157,147,161,181,171,164,161,163,153,175,165,170,156,192,171,173,168,154,173,167,168,159,162,143,153,171,174,186,161,162,166,155,158,165,154,192,155,166,175,146,163,167,159,157,156,165,158,177,168,162,154,153,183,174,169,179,155,161,168,169,178,185,161,171,165,166,171,167,179,173,177,176,175,155,177,193,180,179,164,157,165,164,167,165,145,154,173,164,161,164,148,175,154,162,170,159,170,164,158,157,159,142,161,159,159,165,140,153,156,157,158,158,140,166,162,156,163,161,154,158,157,146,150,141,158,158,152,162,160,140,175,173,169,154,149,182,155,167,171,176,148,163,153,158,165,161,174,180,179,186,153,130,142,144,162,171,150,166,176,154,168,169,126,153,171,158,154,161,149,153,161,157,160,155,178,151,158,157,141,142,155,156,134,152,139,163,176,175,158,166,154,165,160,174,176,141,178,176,160,159,160,140,155,164,144,154,171,166,174,166,170,162,148,179,159,158,167,153,174,175,168,173,164,154,150,169,170,176,155,180,183,145,178,188,154,161,166,169,169,150,160,164,166,160,142,135,169,176,167,158,160,155,165,163,151,155,141,165,148,153,155,158,144,161,127,136,168,177,158,171,167,173,165,149,146,151,158,144,121,155,177,172,154,143,131,160,151,154,143,146,144,165,166,151,160,162,171,178,180,187,181,180,186,179,186,176,144,165,127,137,155,154,148,153,165,174,166,138,151,167,175,169,136,134,162,167,153,148,157,168,182,174,150,157,137,163,151,139,140,136,155,173,151,151,157,145,179,155,172,172,162,158,150,166,165,166,138,174,160,153,143,123,135,171,171,166,152,148,153,179,183,168,163,153,184,171,186,202,195,189,171,190,201,193,186,203,164,158,164,177,158,155,155,180,161,161,159,161,164,173,153,142,155,173,167,154,154,170,165,159,151,160,153,163,159,154,165,132,161,167,133,150,158,161,173,162,169,158,158,157,161,167,154,144,126,146,163,163,151,146,133,152,159,160,147,134,159,173,155,144,135,166,166,161,156,161,153,177,164,149,159,153,146,158,142,150,156,159,162,157,162,164,169,146,164,165,159,168,146,142,169,171,162,139,151,163,175,166,158,147,169,167,160,149,151,146,171,167,157,153,151,156,177,164,173,163,150,167,166,172,174,166,161,161,165,170,164,131,155,172,162,167,163,155,164,174,172,159,162,172,177,180,179,182,176,183,191,175,172,173,166,179,182,172,188,179,206,211,178,173,151,180,189,193,160,160,187,191,174,182,193,148,174,224,255,217,148,119,75,86,76,65,48,32,26,21,17,15,13,11,10,9,7,6,6,5,59,219,255,255,227,229,195,185,183,155,148,157,157,144,133,157,148,141,130,122,135,136,129,121,114,140,152,133,117,123,136,118,104,100,99,125,134,126,97,103,104,101,100,110,81,57,72,77,91,99,85,92,93,90,108,106,106,84,87,93,114,105,103,91,87,75,75,71,67,80,68,60,51,64,68,67,64,49,45,46,48,41,38,32,30,26,29,25,24,21,16,18,18,18,14,10,9,8,8,7,6,5,5,6,5,4,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]];
+const $=id=>document.getElementById(id),a=$('music'),end=273.84;
+const L=[
+['扬琴？','#e8b778','M3 25 9 9H27L33 25ZM8 21H28M9 17H27M11 13H25M13 10l-2 14m12-14 2 14M4 3l13 13M31 3 18 16',[[4.72,25.55],[25.55,46.45,1],[129.93,135.15,1],[135.15,140.37],[140.37,161.23,1],[208.19,229.06],[229.06,244.72,1]],'先找那些敲一下就慢慢淡去的金属亮音，留意它们怎样填进黑嗓换气的空隙。听感像扬琴击弦，拨弦或键盘音色也可能产生相近的颗粒。','若它代表左殇的思虑，黑嗓代表龙的血脉，两者节拍相合，句子却各有各的长短。也可以把这当作乐器为主唱留出空间的编曲手法。',[4.72,25.55,135.15,140.37]],
+['黑嗓','#f19777','M17 11l7 7m-9-4 6 6m-8-9a9 9 0 1 1 11 11ZM14 14 3 26l4 4 12-11M22 9l5 5M4 29l-2 3',[[25.55,29.6],[32.01,46.94],[108.93,113.2],[114.39,134.58],[140.37,141.5],[142,144.1],[144.7,160.3],[229.06,249.93]],'跟着每个字的起音听，尤其注意一声长喊和一串短字之间的差别。粗糙的噪声成分会让具体音高比普通歌唱更难辨。','经文让龙登天，也在警告飞得太高的危险。把黑嗓听成血脉的声音，就会发现它也有劝左殇停手的时候。',[25.55,119.36,154.4,229.06]],
+['二胡感','#8ad4d0','M20 3q-3-3-5 1l3 20m3-20 1 20M14 7l11-2M15 10l10-2M13 23l11-2 5 4-1 5-12 2-5-4ZM23 22l-1 8M3 24l29-10M3 24q7 1 28-7',[[46.45,65.9],[65.9,67.32,1],[88.84,98.63,1],[98.63,109.06],[109.06,129.93,1],[156.02,161.23,1],[166.45,177.1,1],[177.1,187.32],[187.32,192.54,1],[192.54,208.19],[208.19,244.72,1],[244.72,252.41]],'找会滑、会颤的高音。00:57.60 附近能听见同一个音内部的小幅起伏。此行追踪弓弦感主线，后半段也可能叠有吉他、其他弦乐或人声。','既可以听作魂尚存的七情，也可以听作左殇记忆中仍会犹豫的自己。试试盯住 01:03 后的转折，听两种质地如何接力。',[46.45,56.89,62.75,192.54,244.72]],
+['失真声','#75b8ef','M19 12q-2 4-7 2L5 12l4 5q1 3-3 5l-3 7q3 4 10 1l4-6q2-2 6-1l3 1-4-5 9-12 2-4-5 1-13 16M10 24l3 2M15 21l3 2',[[.98,4.88],[25.55,46.45,1],[65.9,72.54],[85.58,109.06,1],[109.06,129.93,1],[164.56,167.87],[167.87,208.19,1],[229.06,249.93,1],[249.93,252.58],[255.53,273.84,1]],'关注有砂砾感的滑音、向上推弯再落下的长音。电吉他可以推弦和揉弦，音色被放大器处理后会多出粗糙的泛音。首尾也可能有音效层。','如果失真吉他是魔堡血脉，魂和它的接力就像父子过招。长音的弯曲方式相似，录音还不足以证明两件乐器逐音齐奏。',[.98,63.2,67.32,249.93,255.53]],
+['无词合唱','#d2b9f6','M13 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0ZM3 28v-6q1-6 8-4M25 18q7-2 8 4v6M9 30v-5q0-6 9-6t9 6v5M4 11a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0M25 11a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0',[[88.65,109.06],[166.75,208.19],[208.19,229.06,1],[229.06,249.93]],'轻声跟哼先上行再折回的“啦”，第三次听的时候，尽量不要被新加入的低声带走。明亮高音有童声感，演唱年龄与分组未核实。','同一旋律换了声音，像演武场上的两个人长大了。到最后，它还可以代表没有机会替自己决定命运的众人。',[88.19,166.45,208.19,229.06]],
+['低位人声','#bf97d7','M11 9a7 7 0 1 0 14 0 7 7 0 1 0-14 0ZM6 29q0-11 12-11t12 11M3 24v6m30-6v6M14 20l4 8 4-8',[[208.19,229.06],[229.06,249.5,1]],'这是合唱中较低、较厚的一层。03:28 前后对比最清楚。音区、叠录人数和混音比例都能造成声音“长大”的印象。','他们又回到小时候练武的地方。那时候，输的人明天还可以再来。',[203,208.19,229.06]],
+['短弦感','#a6c6b3','M19 6q-7-4-7 3l1 5q-9 6-5 12 9 9 16 0 3-5-3-10l1-7q0-3-3-3ZM17 3v25m3-26-1 25M9 21l16-3M6 5l25 22M5 7l25 22',[[67.32,85.58],[85.58,109.06,1],[109.06,129.93,1],[135.15,140.37],[140.37,150.8,1],[187.32,208.19,1]],'听低处成排出现、一起起音又一起停下的颗粒，质感像短弓。它们和低音、鼓组混在一起，无法从成品辨认具体弦乐编制。','开始时低音下行又折返。这里改向上走，像龙已经蓄力，先于经文离开地面。',[67.32,77.76,135.15]],
+['鼓与低音','#b8bcd3','M4 14a14 5 0 1 0 28 0 14 5 0 1 0-28 0M4 14v11c1 7 27 7 28 0V14M6 17l5 11 5-9 6 10 6-11M5 2l12 12M29 2 19 14',[[4.72,15.15,1],[15.15,46.45],[46.45,67.32,1],[67.32,161.23],[163.63,164.45],[166.45,252.8],[255.53,273.84,1]],'这里把低鼓、镲、低音和结尾的低频余响归在一行。按每分钟约 92 拍点头，听 02:41 后的八拍怎样在鼓点消失时保持连贯。','谁能决定时间怎么走？最后两个十六拍已经走完，高处的旋律却又多跑了近四拍。',[15.15,85.58,161.23,249.93,255.53]]];
+const titles='演武场的旧声|落子与警兆|弓弦接过一口气|血脉渐醒|少年切磋|龙出深渊|飞龙之后|悬停八拍|故地再逢|真龙凌空|同一旋律长大了|两个时间同时歌唱|余下的一颗心'.split('|');
+const quick=[[62.75,'弓弦与失真'],[140.37,'黑嗓与亮音'],[88.19,'初唱'],[166.45,'再唱'],[208.19,'低声加入'],[229.06,'双声叠唱']];
+let at=0,url=null;let idx=-1,g=-1,loop=null,raf=0,from=0,to=0,hold=false,drag=null;
+const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0'),exact=t=>fmt(t)+'.'+String(Math.round(t*100)%100).padStart(2,'0');
+const goBtn=(t,title='回听')=>'<button data-go="'+t+'"><em>'+exact(t)+'</em>'+title+'</button>';
+$('keys').insertAdjacentHTML('beforeend',quick.map(v=>goBtn(...v)).join(''));
+$('names').innerHTML=L.map(([name,c,path],i)=>'<button class="lane" style="--c:'+c+'" title="了解'+name+'"><svg viewBox="0 0 36 34"><path d="'+path+'"/></svg>'+name+'</button>').join('');
+const lanes=[...document.querySelectorAll('.lane')];
+function setup(id){let el=$(id),r=Math.min(2,devicePixelRatio),w=el.clientWidth,h=el.clientHeight; if(el.width!==Math.floor(w*r)||el.height!==Math.floor(h*r)){el.width=w*r;el.height=h*r}let ctx=el.getContext('2d');ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,w,h);return [ctx,w,h]}
+function render(t){if(document.querySelector("main").hidden)return;at=t;
+let [p,w,h]=setup('score'),height=(h-30)/L.length,range=Math.min(96,Math.max(27,w/12));
+from=drag===null?Math.min(end-range,Math.max(0,t-range*.32)):drag;to=from+range;
+let x=u=>(u-from)*w/range,head=x(t);
+if(drag===null){$('scrub').min=from;$('scrub').max=to;$('scrub').value=t}
+$('seek').value=t;
+p.font='12px Consolas,monospace';p.textAlign='center';
+for(let i=Math.ceil(from/5)*5;i<=to;i+=5){let X=x(i);p.fillStyle='#a9b7c514';p.fillRect(X,26,1,h);p.fillStyle='#9eafbf';if(X>16&&X<w-16)p.fillText(fmt(i),X,19)}
+G.forEach(([u])=>{p.fillStyle='#f5deab33';p.fillRect(x(u),25,1,h)});
+L.forEach(([label,c,path,parts],i)=>{
+let mid=30+height*(i+.5);let active=parts.some(([s,e])=>t>=s&&t<e);
+lanes[i].classList.toggle('playing',active);
+p.fillStyle=active?c+'0e':'#ffffff04';p.fillRect(0,mid-height/2,w,height-1);
+for(let [s,e,soft] of parts){if(e<from||s>to)continue;
+let on=s<=t&&t<e,half=height*(soft?.19:.315),a=x(s),b=x(e);
+p.beginPath();p.roundRect(a,mid-half,b-a,half*2,Math.min(5,(b-a)/2));p.fillStyle=c+(soft?'20':on?'66':'38');p.fill();p.lineWidth=1;p.strokeStyle=c+(soft?'77':on?'ff':'aa');p.setLineDash(soft?[3,4]:[]);p.stroke();p.setLineDash([]);
+p.save();p.clip();p.fillStyle=p.strokeStyle=c+(soft?'88':on?'ff':'be');p.lineWidth=1.3;p.beginPath();
+if([0,1,6,7].includes(i)){let step=[7,4,0,0,0,0,6,5][i];for(let j=0;j<(b-a)/step;j++){let v=a+j*step+3,H=half*([.8,.28,.51,.38][j%4]);if(i===0){p.moveTo(v-2,mid);p.lineTo(v,mid-3);p.lineTo(v+2,mid);p.lineTo(v,mid+3);p.closePath()}else if(i===6){p.moveTo(v-1,mid+H);p.lineTo(v+2,mid-H)}else if(i===1){p.moveTo(v-2,mid);p.lineTo(v,mid-H);p.lineTo(v+1,mid+H);p.lineTo(v+2,mid)}else p.fillRect(v-1,mid-H,2,H*2)}}else{
+for(let j=0;j<(i>=4?3:2);j++){for(let v=0;v<=b-a;v+=1.5){let Y=mid+half*(Math.sin(v/10+j*.7)*.32+Math.sin(v/23)*.17+(j-(i>=4?1:.5))*.29+(i===3?.2*Math.sin(v*1.9):0));if(v===0)p.moveTo(v+a,Y);else p.lineTo(v+a,Y)}}}p.stroke();p.restore()
+}});
+p.fillStyle='#07121f50';p.fillRect(0,26,head,h);head=Math.min(w-1,Math.max(1,head));p.fillStyle='#ffebbe';p.fillRect(head-1,24,2,h);p.beginPath();p.moveTo(head-5,22);p.lineTo(head,30);p.lineTo(head+5,22);p.fill();
+let [q,d,k]=setup('wav');let z=t*d/end;q.fillStyle='#ffffff0a';q.fillRect(from*d/end,0,range*d/end,k);
+for(let j=0;j<d;j+=3){let v=2+W[Math.floor(j*W.length/d)]*(k-4)/255;q.fillStyle=j<z?'#e8b778':'#8496ad';q.fillRect(j,(k-v)/2,2,v)}
+q.fillStyle='#ffebbe';q.fillRect(z-1,0,2,k);
+$('time').textContent=fmt(t>=end-.01?274:t);idx=Math.max(0,C.findLastIndex(v=>v[0]<=t));g=Math.max(0,G.findLastIndex(v=>v[0]<=t));
+if($('listen').textContent!==D[idx][0]){$('section').textContent=titles[g];$('num').textContent=String(g+1).padStart(2,'0')+' / 13';$('listen').textContent=D[idx][0];$('story').textContent=D[idx][1];$('loop').setAttribute('aria-label','循环听点 '+exact(C[idx][0]))}
+}
+
+
+const essays=["演武场上，魂与左殇早已熟知彼此的步法。反复折返的短音，仿佛两人拆解过无数次的招式。至 02:10，主唱尚未收声，开篇的低音已悄然归来。", "黑嗓先取《需》九二、九三之辞，写非议与险境，继而退回初九的郊野。约 00:40，《乾》九三又言朝夕戒惧。若以清亮的击弦声写左殇落子，经文便如执棋之人的自警。", "魔渊与魂在五座龙柱前过招。父子相隔多年的光阴，尽在一招一式之间。弓弦滑奏，电吉他推弦，音色虽异，旋律却能沿着同一道弧线延续。父亲的刀法也由此在儿子身上有了下文。", "低音由下沉折返转为逐级攀升。左殇寄望于人偶与煌心，魂则在父亲的指点下驾驭血脉。两人同求力量，走的却是殊途。", "合唱初起，只有元音，未着一字。若将它听作少年旧事，一场切磋的胜负，恰是相约明日再战的缘由。众声齐起的规模，又使这段私人回忆带上了颂歌的庄严。", "01:49 先闻“出自穴”，01:59 又起“其亡其亡”。田野、深渊、长天，数秒之间次第掠过。字音越密，越能听出鼓点的沉稳。", "02:10 “大人吉”过后，方有“需于血”。02:34 “亢龙有悔”之后，又闻“休否”。经文经过重排，愿景与代价在不同的时刻抵达。", "每分钟约 92 拍，八拍约合 5.2 秒。鼓点暂歇，听者心中的脉动却仍在延续。合唱再起之时，正可印证这段静候的长度。", "故屋幻景中，两人重返习武之地。第二次合唱仍保留初次的明亮，伴奏的走向却已有变化。重逢之感，恰从这些细微的差异中生出。", "高声部久久悬停，低处仍奔流不息。约 03:15，一串装饰音从持续的歌声上方掠过，仿佛左殇所求的秩序中，仍有他无法预料的变数。", "从 01:28 到 02:46，再到 03:28，低声部的加入使末次合唱格外沉厚。三次回返，恰可容纳少年切磋、雨夜相争与终局决战的记忆。", "约 03:56，“各正性命”与无词合唱相叠。若合唱是众生，便见万物各循其道。若合唱是旧事，便是左殇纵论天地之时，少年仍在演武场上相争。", "第一击为决战定音。余响将尽，第二击又落下。无限煌心已在魂手中，胜负之外，尚有如何度过余生的抉择。"];
+let context,bank,mode=0;
+function mix(){
+ if(!context){context=new AudioContext();const src=context.createMediaElementSource(a),split=context.createChannelSplitter(2),inv=context.createGain(),dif=context.createGain(),lp=context.createBiquadFilter();
+ src.connect(split);split.connect(dif,0);split.connect(inv,1);inv.gain.value=-1;inv.connect(dif);dif.gain.value=.5;
+ src.connect(lp);lp.type='lowpass';lp.frequency.value=240;lp.Q.value=-2;
+ bank=[src,dif,lp].map((n,i)=>{let g=context.createGain();g.gain.value=+(i===mode);n.connect(g).connect(context.destination);return g})}
+ context.resume();
+ bank.forEach((n,i)=>n.gain.setTargetAtTime(+(i===mode),context.currentTime,.012))
+}
+$('mode').onchange=()=>{mode=+$('mode').value;mix()};
+
+
+const pop=$('popup');
+function detail(title,content){hold=!a.paused;a.pause();$('heading').textContent=title;$('body').innerHTML=content;pop.showModal();pop.scrollTop=0}
+const topic=(s,t)=>'<h3>'+s+'</h3><p>'+t+'</p>';
+lanes.forEach((b,i)=>b.onclick=()=>{let [l,,,,h,s,t]=L[i];detail(l,topic('怎么听',h)+topic('剧情联想',s)+'<h3>跳到专辑位置</h3>'+t.map(u=>goBtn(u)).join(''))});
+$('section').onclick=()=>detail('十三段 · 点击跳听',G.map(([t],i)=>'<button class="chapter '+(i===g?'active':'')+'" data-go="'+t+'"><em>'+exact(t)+'</em>'+titles[i]+'</button>').join(''));
+$('notes').onclick=()=>{let [t,title,ear,theory,,,name,how]=C[idx];detail(exact(t)+'　'+title,topic('录音里听见什么',ear)+topic('乐理推断',theory)+topic(name,how)+topic('我的读法',D[idx][1])+topic('段落解读 · '+titles[g],essays[g])+goBtn(t,'从这里重听'))};
+$('guide').onclick=()=>detail('怎样听这场决战',topic('先跟住一个声音','选取本机音频后点播放，竖线穿过彩条时，左侧相应的名字会亮。实线标前景，虚线标衬底。点声部名可以找示例。条纹用来区分音色，不能读出音符或音量。下方小波形取自全曲混音。')+topic('哪些是判断','以 04:33.84 的专辑录音逐段听辨。这里标出容易跟住的声音，淡入淡出和重叠处取近似时间。空白处也可能有被掩盖的乐器。没有独立分轨，无法独奏某件乐器。二胡、吉他与合唱见曲目署名。扬琴、童声及每段音色的具体归属尚不确定。')+topic('原声、两侧和低频','顶部下拉菜单可切换。听两侧用左声道减去右声道并减半，削弱居中的声音，混响也会留下。听低频用 240 Hz 低通滤波，低鼓与低音会一起保留。两种模式均不能提取独立乐器。')+topic('三个值得试的听法','先点“初唱”“再唱”“低声加入”，听同一条旋律是否像人长大了。然后比较两组音色，一组长音接力，一组短音填入歌词的空隙。最后到“双声叠唱”，试着唱完黑嗓身后的旋律。')+topic('关于故事','魂与左殇的音色分配、演武场上的年龄变化和攻守联想，属于听众解读。画面跟随专辑进度，未经实机逐帧对照。章节标题可打开目录。点乐理细读会暂停，关掉后恢复此前的播放状态。')+'<h3>延伸阅读 · 联网打开</h3>'+[['曲目署名','https://y.qq.com/n/ryqq/songDetail/000AgIc53CsvHy'],['魔渊与五座龙柱','https://wiki.biligame.com/yingzhiren/暗魔天堡之主：魔渊'],['终章演武场','https://wiki.biligame.com/yingzhiren/组织冥主：左殇（终章）'],['真龙之躯','https://wiki.biligame.com/yingzhiren/左殇：真龙之躯'],...['乾','需','否'].map(s=>['周易 · '+s,'https://zh.wikisource.org/zh-hans/周易/'+s])].map(([s,u])=>'<a target="_blank" rel="noopener noreferrer" href="'+u+'">'+s+' ↗</a>').join(''));
+$('close').onclick=()=>pop.close();pop.onclose=()=>{if(hold)play();hold=false};
+function play(){if(!url){$("file").click();return}if(context)context.resume();if(a.ended)a.currentTime=0;a.play().catch(e=>{if(e.name!=='AbortError')$('error').hidden=false})}
+function toggle(){if(a.paused)play();else a.pause()}
+function lf(v){loop=v;$('loop').setAttribute('aria-pressed',!!v)}
+function jump(t,go=true){window.cut=null;lf(null);if(url)a.currentTime=+t;render(+t);if(go)play()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;hold=false;if(pop.open)pop.close();jump(b.dataset.go)});
+$('loop').onclick=()=>{if(!url){$("file").click();return}if(loop){lf(null);return}lf([C[idx][0],C[idx+1]?.[0]??end-.04]);a.currentTime=loop[0];render(a.currentTime);play()};
+$('prev').onclick=()=>jump(C[Math.max(0,idx-1)][0]);$('next').onclick=()=>jump(C[(idx+1)%C.length][0]);$('rate').onchange=()=>a.playbackRate=+$('rate').value;$('play').onclick=toggle;
+$('seek').oninput=e=>jump(e.target.value,false);$('scrub').onpointerdown=()=>drag=from;
+$('scrub').oninput=e=>jump(e.target.value,false);window.addEventListener('pointerup',()=>{if(drag!==null){drag=null;render(a.currentTime)}});window.addEventListener('pointercancel',()=>drag=null);
+$('screen').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();$('screen').hidden=!document.fullscreenEnabled;
+document.addEventListener('keydown',e=>{if($('screenPop').open||document.querySelector('main').hidden||pop.open||e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='SELECT')return;let id={ArrowLeft:'prev',ArrowRight:'next',Space:'play',KeyL:'loop'}[e.code];if(!id)return;if(e.target.type==='range'&&e.code.startsWith('Arrow'))return;if(e.code==='Space'&&e.target.tagName==='BUTTON'&&e.target.matches(':focus-visible'))return;e.preventDefault();$(id).click()});
+function btn(){let pause=a.paused;$('play').innerHTML='<svg viewBox="0 0 24 24"><path d="'+(pause?'M6 3L21 12 6 21Z':'M5 4h5v16H5zM15 4h5v16h-5z')+'"/></svg>';$('play').setAttribute('aria-label',pause?'播放':'暂停')}
+function check(){if(window.cut&&a.currentTime>=window.cut){window.cut=null;a.pause();return}if(loop&&a.currentTime>=loop[1])a.currentTime=loop[0]}
+function step(){check();if(window.yiTick)window.yiTick();render(a.currentTime);if(!a.paused)raf=requestAnimationFrame(step)}
+a.onplay=()=>{btn();cancelAnimationFrame(raf);step()};a.onpause=()=>{btn();cancelAnimationFrame(raf);render(a.currentTime)};a.ontimeupdate=check;a.onended=()=>{if(loop){a.currentTime=loop[0];play()}};a.onerror=()=>$('error').hidden=false;window.onresize=()=>render(at);
+render(0);btn();
+
+
+$('load').onclick=()=>$('file').click();
+$('file').onchange=()=>{
+ const f=$('file').files[0];if(!f)return;
+ const pos=at;a.pause();lf(null);if(url)URL.revokeObjectURL(url);
+ $('error').hidden=true;url=URL.createObjectURL(f);
+ a.onloadedmetadata=()=>{let ok=Math.abs(a.duration-end)<1.5;
+ $('msg').textContent=ok?'已载入本机音频 · 按播放开始':'所选音频时长与专辑版不同，讲解可能错位。请核对版本。';
+ $('load').textContent='更换音频';a.playbackRate=+$('rate').value;jump(Math.min(pos,a.duration),false)};
+ a.src=url;$('file').value='';
+};
+</script><script>//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(row * cellSize, col * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+
+/* MIT License. Copyright (c) 2009 Kazuhiko Arase
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
+</script><script>
+{const samples=8000*end,buf=new ArrayBuffer(samples+44),v=new DataView(buf),u=new Uint8Array(buf);
+function chars(n,s){for(let i=0;i<s.length;i++)u[n+i]=s.charCodeAt(i)}
+chars(0,'RIFF');chars(8,'WAVEfmt ');chars(36,'data');
+for(let [n,x] of [[4,samples+36],[16,16],[24,8000],[28,8000],[40,samples]])v.setUint32(n,x,true);
+for(let [n,x] of [[20,1],[22,1],[32,1],[34,8]])v.setUint16(n,x,true);
+u.fill(128,44);url=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}));a.src=url;}
+(()=>{
+const offline=false,qq="https://y.qq.com/n/ryqq/songDetail/000AgIc53CsvHy", net=location.protocol.startsWith('http')&&!offline;
+const names=['序曲','故人','音色','合唱','周易','全曲','余音'];
+const main=document.querySelector('main'),stage=$('scene'),root=$('show'),dialog=$('screenPop');
+$('slot').append(main);
+let page=0;
+const art='<svg class="art" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="moon" x2="0" y2="1"><stop stop-color="#ffda98"/><stop offset="1" stop-color="#bd5541"/></linearGradient><linearGradient id="fog"><stop stop-color="#141c29"/><stop offset=".38" stop-color="#141c29" stop-opacity=".82"/><stop offset=".8" stop-color="#141c29" stop-opacity="0"/></linearGradient></defs><circle cx="914" cy="280" r="172" fill="url(#moon)"/>'+Array.from({length:46},(_,i)=>'<path d="M'+(650+(i*77)%400)+' '+(120+i*7)+'h'+(i*13%170)+'" stroke="#172437" stroke-opacity=".35" stroke-width="'+(i%4+1)+'"/>').join('')+['#526270','#364458','#263548','#1b2838','#111c2a'].map((c,j)=>'<path fill="'+c+'" d="M0 640 '+Array.from({length:301},(_,i)=>'L'+i*4+' '+(330+j*56+52*Math.sin(i/24+j*2)+11*Math.cos(i/6)+6*Math.sin(i*1.9)+22*Math.cos(i/17+j*3))).join(' ')+' V640Z"/>').join('')+'<path fill="url(#fog)" d="M0 0H1200V640H0Z"/>'+Array.from({length:13},(_,i)=>'<path fill="none" d="M560 '+(590-i*6)+' Q780 '+(545-i*23)+' 952 410 T1220 '+(180+i*12)+'" stroke="#f2b274" opacity=".33"/>').join('')+Array.from({length:10},(_,i)=>'<path fill="none" d="M630 '+(170+i*14)+' Q860 '+(220+i*13)+' 952 410 T1220 '+(510-i*7)+'" stroke="#96e6e5" opacity=".4"/>').join('')+'</svg>';
+const tag=s=>'<div class="tag">'+s+'</div>',title=s=>'<h2>'+s+'</h2>',para=s=>'<p>'+s+'</p>',line=s=>'<div class="line">'+s+'</div>',button=(s,fn,cls='')=>'<button class="'+cls+'" data-action="'+fn+'">'+s+'</button>',song='<a target="_blank" rel="noopener" href="'+qq+'">QQ 音乐听原曲 ↗</a>';
+const sample=(i,t,desc)=>button('<b>'+fmt(t)+'</b>'+desc,'clip'+i,'choice');
+let clips=[[4.72,15.15],[46.45,56.89],[62.75,73],[140.37,150.8],[88.19,98.63],[166.45,176.89],[208.19,218.63],[229.06,249.93]];
+const stills=[];
+const bgURL='https://www.gamersky.com/handbook/202611/2244712';
+let part=0,cover='',coverOriginal='';
+const scenes=[
+['故人','少年同门','魂与左殇自幼为刺客组织的首领沐天邈所收养，同奉一人为义父。演武场上，刀剑相向，胜负难分。年复一年的切磋，使他们成了最熟悉彼此招式的人。','那时，二人尚不知各自身世。左殇是龙氏后裔，魂是暗魔天堡之主魔渊的儿子。两族累世的恩怨，终将落在这对义兄弟身上。','终章 · 魂回到故屋幻景','若以一缕弦音写魂，何处见锋芒，何处见柔情？'],
+['雨夜','雨夜，两心殊途','左殇设局，魂亲手杀死义父。自此，左殇执掌组织，魂独负弑父之名。雨夜重逢，两人的兵刃几乎同时刺入彼此心口。','医者鬼手道出两种续命之法。左殇择“闭心”，以机关维系心跳，舍去七情六欲。魂则请鬼手施“毒心之术”，以剧毒换得六十六日，喜怒哀乐得以保全。','终章 · 左殇举剑，向魂发出最后的挑战','一个舍尽七情，一个甘受余生之短。'],
+['决战','天下之安，系于谁手？','“浊”正侵蚀人间。左殇将意识移入金色人偶，欲借机械心脏“无限煌心”驾驭此力，以一己之身挽救影境。','魂亲见村落因这一计划而毁，亦深知一人独掌众生生死的危险。与父亲魔渊五度交手之后，他终于学会驾驭自身血脉，再度迎向故人。','终章 · 左殇的第二形态「真龙之躯」','少年时胜负未分，尚有明日。此战之后，再无后约。']];
+function backstory(){
+let [k,t,u,v,l,m]=scenes[part],src=bgURL+(part===2?'_3':'')+'.shtml';
+return '<div class="storygrid"><div>'+tag('第一幕　／　'+k+'　0'+(part+1)+' · 03')+title(t)+para(u)+para(v)+'</div><figure>'+(stills.length?'<button data-action="photo" class="photo" title="放大实机截图"><img alt="'+l+'" src="'+stills[part]+'"></button>':'<div class="panelArt">'+art+'</div>')+'<figcaption><a href="'+src+'" target="_blank" rel="noopener">'+(stills.length?l+'　/　All Things How · 游民星空 ↗':'查看原图 · '+l+' ↗')+'</a></figcaption><blockquote>'+m+'</blockquote></figure></div>'+line(scenes.map((v,i)=>button('0'+(i+1)+'　'+v[0],'part'+i,i===part?'cta':'')).join(''))
+}
+const light=document.createElement('dialog');light.id='light';light.innerHTML='<img alt="终章实机画面"><button>关闭 ×</button>';document.body.append(light);light.onclick=()=>light.close();
+const picker=document.createElement('input');picker.type='file';picker.accept='image/jpeg,image/png,image/webp';picker.hidden=true;document.body.append(picker);
+function setCover(){
+if(!cover)return;
+stage.querySelector('.stillBox')?.remove();let old=stage.querySelector('.art');if(old)old.remove();
+const fig=document.createElement('img');fig.className='coverShot';fig.alt='用户选择的标题截图';fig.src=cover;stage.prepend(fig);
+}
+picker.onchange=()=>{const f=picker.files[0];if(!f)return;const img=new Image();img.onload=()=>{cover=img.src;stage.querySelector('.coverShot')?.remove();setCover();$('undoShot').hidden=false};img.onerror=()=>alert('图片无法打开，请换一张 PNG 或 JPG。');img.src=URL.createObjectURL(f);picker.value=''};
+const duoPics=[];
+const orig=(t,caption,short=false)=>'<a class="filmRef" target="_blank" rel="noopener" href="https://www.bilibili.com/video/'+(short?'BV1jwUMz9EWV':'BV1kr4M6hEWZ')+'/?t='+t+'">'+caption+' ↗</a>';
+function sceneRefs(){if(page===4)return;
+ const links=[[],[orig(3675,'竹林旧事 · 1:01:15'),orig(11320,'旧日回忆 · 3:08:40')],[orig(220,'刀剑相交 · 03:40'),orig(240,'雨中近景 · 04:00')],[orig(10440,'故地对峙 · 2:54:00'),orig(10800,'真龙 · 3:00:00')],[orig(10870,'火光中的回忆 · 3:01:10')],[orig(3675,'回看竹林 · 1:01:15')],[orig(11235,'黑金交锋 · 3:07:15')]];
+ if(page===5)return;
+ if(page===6||page===0){
+ const j=page===0?1:0;
+ if(offline){
+ stage.querySelector('.art')?.remove();
+ const f=document.createElement('figure');f.className='stillBox';f.innerHTML='<button class="photo" title="放大原图"><img alt="'+(j?'决战结局统计画面':'决战字卡')+'" src="'+duoPics[j]+'"></button><figcaption>'+(j?orig(2204,'决战结局画面 · wy521angel　36:44',true):orig(11450,'结局字卡 · BuriedAlien　3:10:50'))+'</figcaption>';
+ stage.append(f); f.querySelector('button').onclick=()=>{light.querySelector('img').src=duoPics[j];light.showModal()};
+ }else stage.querySelector('.narrow').insertAdjacentHTML('beforeend',j?orig(2204,'看结局画面 · wy521angel　36:44',true):orig(11450,'看结局字卡 · BuriedAlien　3:10:50'));
+ return}
+ let ref=links[page===1?part+1:page+2];
+ if(ref)stage.insertAdjacentHTML('beforeend','<div class="sourceRow"><small>实机回看 · B 站 / BuriedAlien</small>'+ref.join('')+'</div>')
+}
+function decorate(){sceneRefs();if(page!==0)return;
+ const box=stage.querySelector('.narrow');
+ box.insertAdjacentHTML('beforeend','<div id="webAudioReady"><button id="localEntry">选取本机音频</button><small>课堂可随教室音响静音看谱。个人听析可选取专辑版音频，仅在本机播放。</small></div>');
+ $('localEntry').onclick=()=>$('file').click();
+}
+$('file').addEventListener('change',()=>{if($('file').files.length&&page===0)navigate(5)});
+function previous(){if(page===4&&yiStep>0){yiStep--;navigate(4);return}if(page===5)yiStep=4;if(page===1&&part>0){part--;navigate(1);return}if(page===2)part=2;navigate(Math.max(0,page-1))}
+
+
+
+const YiWords=[[25.58, 29.55, "小有言", "需 · 九二", "有一点非议，周围出现了议论。", "魂背上弑父之名。谁在讲述那一夜，决定了江湖怎样看他。"], [32.01, 33.71, "致寇至", "需 · 九三", "把敌人招来了。原爻说人在泥地里等待，已经离危险太近。", "左殇想制服“浊”，魂却追问，主动接近它，会不会让灾难来得更早？"], [34.02, 36.17, "需于郊", "需 · 初九", "留在郊外等候，离险境还远。", "左殇能耐心等待出手的机会。魂愿意给后人留下寻找办法的时间。"], [37.27, 39.55, "有孚", "需 · 卦辞", "心中有诚信，值得信赖。孚读 fú。", "左殇深信自己能成事，魂却无法再把众人的性命托付给他。自信和守信相差多远？"], [39.61, 41.58, "终日乾乾", "乾 · 九三", "从早到晚勤勉不懈。两个乾都读 qián。", "兄弟俩在演武场反复拆招。那时，最好的对手也帮自己变强。"], [41.62, 44.22, "夕惕若厉", "乾 · 九三", "到了夜里还保持警惕，知道处境危险。惕读 tì。", "左殇防备了对手的每一步。他给自己的判断留下多少怀疑？"], [44.26, 46.97, "无咎", "乾 · 九三", "没有过失，可以免于责咎。咎读 jiù。", "计划成功和问心无愧，魂会用哪一个来衡量代价？"], [109.06, 113.33, "出自穴", "需 · 六四", "从洞穴里出来。放在全爻中，可理解为脱离险境。", "左殇要带整个影境脱险。先听到这一半，听众还不知道代价。"], [114.34, 116.63, "光亨", "需 · 卦辞", "光明而通达，前路得以畅通。", "如果“浊”真能被控制，左殇眼前会是一条怎样的出路？"], [116.88, 119.52, "需于沙", "需 · 九二", "在河边的沙地上等候，比郊外更接近水险。", "危险越来越近，等待也越来越难。魂只剩六十六天，却仍愿意相信后来的人。"], [119.56, 121.8, "其亡其亡", "否 · 九五", "反复告诫自己，可能覆亡，要当心。", "左殇看见了影境覆灭的危险。他也看见自己成功以后可能带来的危险了吗？"], [121.81, 123.76, "见龙在田", "乾 · 九二", "龙显现在田野，开始显露才能。见在这里通“现”。", "左殇从与魂对练的少年，一步步走到众人面前。"], [123.77, 125.15, "或跃在渊", "乾 · 九四", "龙在深渊处试着跃起，进退仍有选择。", "从谋划到把意识移入人偶，哪一步还能够回头？"], [125.16, 126.38, "飞龙在天", "乾 · 九五", "龙飞到天上，处在大有作为的位置。", "真龙之躯把左殇的理想变成了看得见的力量。"], [126.39, 127.71, "云行雨施", "乾 · 彖传", "云在运行，雨水降下。", "一个要拯救苍生的人，想让自己的力量像雨一样惠及众人。"], [127.72, 129.93, "品物流形", "乾 · 彖传", "万物在滋养中各自成形。品物指各类事物。", "如果天下太平，庞镇、陆家村的人本该有各自的日子。"], [129.94, 134.58, "大人吉", "否 · 九五", "有德有位的人能得吉。这里的大人指能担当重任者。", "左殇有力量担当重任。谁又能判断，他的选择值得托付？"], [140.37, 141.48, "乾", "乾 · 卦名", "卦名，读 qián。这里可联想到天的刚健与创生之力。", "把这一声听成左殇向天发问，随后出现的却是一个“血”字。"], [142.12, 143.5, "需于血", "需 · 六四", "在流血受伤的险境里等待。", "脱险的愿望先唱了出来，庞镇与陆家村付出的代价现在才被听见。"], [143.51, 144.29, "龙", "乾 · 龙象", "《乾》用龙在不同处境中的行动说进退。这个单字不能锁定某一爻。", "龙氏血脉给了左殇一个身份，也给了他一定要赢的理由。"], [144.87, 147.46, "保合太和", "乾 · 彖传", "保全并维系万物之间的和谐。太和也有作“大和”的版本。", "左殇要结束纷争。魂担心绝对的控制会毁掉他想守住的和谐。"], [147.47, 149.84, "乃利贞", "乾 · 彖传", "如此才有利于守正。贞在这里按正固来讲。", "魂为了保住自己的心选择毒心。他愿意用寿命来守住什么？"], [150.54, 152.53, "大明终始", "乾 · 彖传", "洞察事物从开始到终结的过程。", "左殇擅长把结局倒推成一步步计划，魂却是最难算进去的那个人。"], [152.54, 154.36, "六位时成", "乾 · 彖传", "一卦六个位置，各有适合它的时机。", "小时候出招只为切磋。今天同样的招式，输赢已经有了别的分量。"], [154.37, 157.67, "亢龙有悔", "乾 · 上九", "龙升到过高的地方，继续向上会有悔。亢读 kàng。", "左殇得到最强的躯体，却可能失去唯一能当面反驳他的知己。"], [157.68, 160.69, "休否", "否 · 九五", "闭塞的局面得以终止。否在这里读 pǐ。", "终于能够结束乱局了。可左殇是否也结束了旁人说“不”的可能？"], [229.18, 230.65, "大哉乾元", "乾 · 彖传", "赞叹天道创始万物的力量。", "两个人的决斗忽然唱到天地。左殇相信这一战会决定整个影境的命运。"], [230.66, 232.25, "万物资始", "乾 · 彖传", "万物依靠它才有开端。", "想象一下左殇渴望建立的新世界，才能理解他为什么愿意押上一切。"], [232.26, 233.62, "乃统天", "乾 · 彖传", "它统摄着天的运行。", "“统天”容易让人想到左殇的抱负。经文这里谈的是天道。"], [233.63, 236.34, "乾道变化", "乾 · 彖传", "天道运行，万物随之变化。", "两人曾一起长大，也走向了彼此都没想到的地方。"], [236.35, 239.45, "各正性命", "乾 · 彖传", "万物各自成就其禀性与生命。", "魂想把未来留给会作出不同选择的人。留意合唱仍按自己的节奏走。"], [239.46, 241.79, "首出庶物", "乾 · 彖传", "居于众物之前，引领众物。", "左殇愿意站到最前面。引领与替人决定之间，界线在哪里？"], [241.8, 244.13, "利涉大川", "需 · 卦辞", "有利于渡过大河，也常用来比喻渡过艰险。", "一人要亲自渡过大河，另一人相信后来的人还能找到别的渡法。"], [244.14, 247.1, "终吉", "需 · 九二或上六", "最终得吉。《需》九二和上六都出现过这两个字。", "魂赢了决战，如何处置无限煌心仍要由他自己选择。"], [247.11, 249.92, "万国咸宁", "乾 · 彖传", "各地都安宁。咸在这里是“都”的意思。", "魂与左殇都希望普通人平安。他们争的是谁有权决定需要付出的代价。"]];
+const YiScenes=[
+['需','临险而待','《需》言等待。“小有言”指略有非议，“致寇至”指招致外敌。“需于郊”写远离险境、静候于郊野。“有孚”则言诚信。','左殇筹谋多年，仍欲亲手了结一切隐患。魂的余生仅有六十六日，却愿将未来托付后人。','黑嗓长吟，击弦声仍循原有节拍前行。两人所等的，是否是同一个未来？',[0,1,2,3],[[25.35,39.56,'听开头的停顿']]],
+['需','脱险与流血，何者在先？','《需》六四言“需于血，出自穴”。身在险中，负伤而待，终得出穴。歌中先取后半句，三十余秒后才补入前半句。','左殇所见，是有望获救的影境。魂所见，是已然破碎的家园。脱险与流血，是否落在同一群人身上？','两句之间相隔约半分钟。“需于血”响起时，清亮的击弦声也已归来。',[7,18],[[108.8,113.5,'先唱 · 出自穴'],[140.16,144.35,'后唱 · 需于血']]],
+['乾','飞龙之上，尚有一爻','龙现于田，试跃于渊，继而飞天。卦中的六道横线称为爻，自下而上数，“飞龙在天”居第五。再进一爻，便是“亢龙有悔”，意为登高过度，终将生悔。','左殇既得真龙之躯，世间还有几人敢劝他止步？昔日与他拆招的魂，如今唯有拔刀相谏。','从“见龙在田”至“飞龙在天”，仅四秒有余。“亢龙有悔”却迟了近半分钟。',[11,12,13,24],[[121.54,126.43,'听龙飞升'],[154.1,160.81,'再听亢龙']]],
+['否','将胜之际，何以言亡？','否（pǐ），上下隔绝之意。“休否”指闭塞将止，“大人吉”指身负重任者得吉。局势转好之时，尤须以“其亡其亡”警醒自身，慎防覆亡。','若黑嗓是龙氏血脉的声音，那么赋予左殇力量的，恰也是劝他收手的那一声。','原文先言“休否，大人吉”，再言“其亡其亡”。歌中警语在前，紧随其后的便是龙的飞升。',[10,16,25],[[119.25,126.4,'警告与飞升'],[129.62,134.75,'大人吉'],[157.44,160.78,'休否']]],
+['乾','何谓天下太平？','《乾·彖传》以“各正性命”写万物各遂其性，以“万国咸宁”写天下皆安。“咸”即“皆”。','左殇欲以一己之力镇住灾厄，魂愿为后来者留下选择的余地。同愿天下安宁，二人竟因此兵刃相向。','黑嗓依经文断句，无词合唱自循旋律。两种声音各行其道，恰在“各正性命”处相合。',[29,30,34],[[229.06,250,'听两种声音'],[235.85,239.49,'只听各正性命']]]
+];
+let yiStep=0,yiRun=null;
+let yiPopup=document.createElement('dialog');yiPopup.id='yiIndex';document.body.append(yiPopup);
+const yiTime=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');
+function yiView(){
+ const [hex,title,plain,story,prompt,ids,ex]=YiScenes[yiStep];
+ const pattern={乾:'111111',需:'010111',否:'111000'}[hex];
+ return '<div class="yi"><div class="yiTop"><b>第四幕　／　黑嗓里的《周易》</b><button data-yi="index">35 句白话索引 ↗</button></div><h2>'+title+'</h2><div class="yiGrid"><div><div class="yiIntro"><div class="hex" aria-hidden="true">'+[...pattern].map(c=>'<i class="h'+c+'"></i>').join('')+'</div><span>'+hex+'卦</span><small>按演唱顺序 · 点句回听</small></div>'+ids.map(i=>'<button class="yiWord" data-word="'+i+'"><em>'+yiTime(YiWords[i][0])+'</em><strong>'+YiWords[i][2]+'</strong><small>'+YiWords[i][3]+'</small></button>').join('')+'</div><div class="yiTexts"><b>经文大意</b><p>'+plain+'</p><b>带回故事 · 一种解读</b><p>'+story+'</p></div></div><div class="yiTip">'+prompt+'</div><div class="yiPlay">'+ex.map(([t,e,l],i)=>'<button data-ex="'+i+'">▶ '+l+'</button>').join('')+'<button data-yi="stop" hidden>停止 ■</button><span id="yiNow"></span></div><div class="yiDots">'+['等候','血与穴','龙的进退','存亡之忧','天下太平'].map((k,i)=>'<button class="'+(yiStep===i?'on':'')+'" data-part="'+i+'">'+k+'</button>').join('')+'</div></div>';
+}
+function yiIndex(){
+ a.pause();yiPopup.innerHTML='<div class="row"><h2>唱词白话 · 35 句</h2><button class="right" data-yi="close">关闭 ×</button></div><div class="yiBody"><p>按听到的顺序排。卦是六条线组成的图形，每条线叫爻（yáo），从下往上数。九表示阳爻，六表示阴爻。彖（tuàn）传解释整卦。以下是课堂释义，个别字句还有别的解释。</p><p>查原文　'+['乾','需','否'].map(h=>'<a target="_blank" rel="noopener" href="https://zh.wikisource.org/zh-hans/周易/'+h+'">《'+h+'》</a>').join('　')+'</p>'+YiWords.map(([t,e,l,k,d,r],i)=>'<article><button data-word="'+i+'">▶ '+yiTime(t)+'　'+l+'</button>　<small>'+k+'</small><p>'+d+'</p><p class="yiRead">联想　'+r+'</p></article>').join('')+'</div>';yiPopup.showModal();yiPopup.scrollTop=0
+}
+function yiRefresh(){
+ let t=a.currentTime,id=YiWords.findIndex(([x,y])=>x<=t&&t<y);
+ document.querySelectorAll('[data-word]').forEach(el=>el.classList.toggle('now',!!yiRun&&+el.dataset.word===id));
+ if($('yiNow'))$('yiNow').textContent=yiRun?(id>=0?YiWords[id][2]:'♪'):'';
+ let stop=stage.querySelector('[data-yi=stop]');if(stop)stop.hidden=!yiRun
+}
+function yiListen(t,e){a.pause();lf(null);a.playbackRate=1;$('rate').value='1';jump(Math.max(0,t),false);yiRun=[t,e];window.cut=e;yiRefresh();play()}
+a.addEventListener('timeupdate',()=>{if(yiRun)yiRefresh()});
+a.addEventListener('pause',()=>{if(yiRun&&a.paused){yiRun=null;window.cut=null;yiRefresh()}});
+yiPopup.onclose=()=>a.pause();
+document.addEventListener('click',ev=>{
+ let el=ev.target.closest('[data-yi],[data-word],[data-part],[data-ex]');if(!el)return;
+ let {yi,word,part:sub,ex}=el.dataset;
+ if(yi==='close')yiPopup.close();if(yi==='index')yiIndex();if(yi==='stop')a.pause();
+ if(sub!==undefined){yiStep=+sub;navigate(4)}
+ if(ex!==undefined){const [t,e]=YiScenes[yiStep][6][+ex];yiListen(t,e)}
+ if(word!==undefined){const [t,e]=YiWords[+word];if(yiRun&&yiRun[0]===t-.18)a.pause();else yiListen(t-.18,e+.08)}
+});
+
+
+window.yiTick=()=>{if(yiRun)yiRefresh()};
+function view(){switch(page){
+case 0:return art+'<div class="narrow">'+tag('《影之刃零》决战曲　·　交互式音乐赏析')+'<h2 class="big">赤黑断龙</h2>'+title('刀剑之间，犹闻少年')+para('从演武场到决战之夜，魂与左殇交手无数。那段无词的旋律三度归来，昔日少年已各有归途。')+line(button('进入演武场 →','next','cta')+(offline?button('▶ 直接听全曲','all'):song))+line('<small>词曲、编曲　薄彩生　 /　 演唱　八点四十八 · 阿澜</small>')+'</div>';
+case 1:return backstory();
+case 2:return tag('第二幕　／　音色实验')+title('一声既起，余音何往？')+para('击弦声清亮，触弦之后渐次消隐。弓弦声绵长，行至中途仍可转折。两种余韵，如何写出两个人的性情？')+line(sample(0,4.72,'颗粒分明的亮音')+sample(1,46.45,'会颤动的长音'))+line(sample(2,62.75,'弓弦与失真接力')+sample(3,140.37,'黑嗓与亮音穿插'))+line(button('展开音色解读','reveal'))+'<p id="answer" hidden>扬琴般的击弦声与黑嗓同拍而异句，犹如左殇缜密的谋算与难驯的龙氏血脉。二胡般的弓弦声与电吉他却能接续同一道滑音，令人想起魂与魔渊的五度交锋。父亲的招式化入儿子的刀法，旋律也在音色更替之间完成了传承。';
+case 3:return tag('第三幕　／　对照听')+title('旧调三叠，岁月有声')+para('三段无词合唱，各约十秒。旋律的起伏依稀相同，人声的厚薄却在何处有了变化？')+line(sample(4,88.19,'第一遍')+sample(5,166.45,'第二遍')+sample(6,208.19,'第三遍'))+line(button('揭晓听点','reveal'))+'<p id="answer" hidden>第三次合唱，低声部显著增厚。熟悉的旋律使人认出故人，沉下来的嗓音却道出了离别以来的岁月。';
+case 4:return yiView();
+case 6:return art+'<div class="narrow">'+tag('尾声　／　曲终余思')+title('若有明日，<br>何须今日决胜？')+para('魂与父亲以刀相认，与故人以刀作别。两声重击，一声落在已定的胜负上，一声留给手握无限煌心的魂。此后，余生何往？')+line(button('再听最后两击','last')+button('返回开场','home')+song)+line('<small>录音按专辑版计时 · 人物象征为赏析观点<br>曲目信息、人物图鉴与《周易》原文见全曲页的读谱说明。</small>')+'</div>';
+default:return ''}}
+let origin=null;
+let coverListen=false;const revealClip=document.createElement('button');
+revealClip.id='listenReveal';revealClip.hidden=true;
+main.querySelector('.subs').before(revealClip);
+function maskClip(mask){
+ main.classList.toggle('blind',mask);
+ main.querySelector('#names').inert=mask;
+ revealClip.textContent=mask?'显示讲解':'收起讲解';
+ revealClip.setAttribute('aria-expanded',String(!mask))
+}
+revealClip.onclick=()=>{maskClip(!main.classList.contains('blind'));render(a.currentTime)};
+function navigate(n){
+const sampleMode=n===5&&(coverListen||origin===2||origin===3);coverListen=false;
+revealClip.hidden=!sampleMode;maskClip(sampleMode);
+window.cut=null;a.pause();yiRun=null;page=n;root.classList.toggle('inPlay',n===5);main.hidden=n!==5;$('startSong').textContent=n===5?(origin!==null?'回到讲解':'去尾声'):'全曲听析';stage.innerHTML=view();decorate();$('pips').innerHTML=names.map((name,i)=>button(name,'nav'+i,i===n?'lit':'')).join('');[...$('pips').children].forEach((b,i)=>b.setAttribute('aria-label',names[i]));$('backPage').disabled=n===0;$('forward').textContent=n===6?'返回开场':n===5&&origin!==null?'回到讲解 ↩':(n===1&&part<2||n===4&&yiStep<4)?'继续 →':'下一幕 →';if(n===5)render(a.currentTime);else origin=null;
+if(!offline&&[2,3,4].includes(n))stage.insertAdjacentHTML('beforeend','<small style="margin-top:18px">分享版默认静音走谱，可跟随教室音响。选择本机音频后可听选段。</small>');window.scrollTo(0,0)}
+function excerpt(s,e){origin=page;navigate(5);jump(s);window.cut=e}
+function next(){if(page===3)yiStep=0;if(page===4&&yiStep<4){yiStep++;navigate(4);return}if(page===0)part=0;if(page===1&&part<2){part++;navigate(1);return}navigate(page===5&&origin!==null?origin:(page+1)%7)}
+root.addEventListener('click',ev=>{let k=ev.target.closest('[data-action]')?.dataset.action;if(!k)return;
+if(k==='nav1')part=0;if(k==='nav4')yiStep=0;
+if(k==='choose')picker.click();
+if(k==='undo'){cover='';navigate(0)}
+if(k==='photo'){light.querySelector('img').src=stills[part];light.showModal()}
+if(k.startsWith('part')){part=+k.slice(4);navigate(1)}
+if(k==='next')next();if(k==='all'){coverListen=true;navigate(5);jump(0)}if(k==='last')excerpt(249.93,273.84);if(k==='home')navigate(0);if(k==='reveal')$('answer').hidden=!$('answer').hidden;if(k.startsWith('nav'))navigate(+k.slice(3));if(k.startsWith('clip'))excerpt(...clips[+k.slice(4)])});
+$('startSong').onclick=()=>{if(page===5){next();return}navigate(5)};$('forward').onclick=next;$('backPage').onclick=previous;$('full').hidden=!document.fullscreenEnabled;$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+document.addEventListener('keydown',e=>{if(yiPopup.open||light.open||dialog.open||pop.open||e.target.tagName==='SELECT')return;if(e.code==='PageDown'||(page!==5&&e.code==='ArrowRight')){e.preventDefault();next()}if(e.code==='PageUp'||(page!==5&&e.code==='ArrowLeft')){e.preventDefault();previous()}});
+$('sendQR').onclick=()=>{a.pause();const dest=net?location.href.split('#')[0]:($('siteLink').dataset.url||qq);let qr=qrcode(0,'M');qr.addData(dest);qr.make();$('code').innerHTML=qr.createSvgTag(5,20);$('qrTitle').textContent=dest!==qq?'扫码打开课堂网页':'扫码前往 QQ 音乐';$('qrInfo').textContent=dest!==qq?'用手机看谱，跟着教室的音乐听。':'本地文件没有公网地址。此码只打开曲目页，播放取决于平台与账号。';$('qrTarget').href=$('qrTarget').textContent=dest;dialog.showModal()};
+$('siteLink').hidden=net;
+$('siteLink').onclick=()=>{const link=prompt('网站上线后粘贴公开的 HTTPS 网址。留空恢复 QQ 音乐。此设置仅本次打开有效。',$('siteLink').dataset.url||'');if(link===null)return;try{let u=link?new URL(link.trim()):null;if(u&&(u.protocol!=='https:'||u.username||u.password||u.href.length>450))throw Error();$('siteLink').dataset.url=u?u.href:'';dialog.close();$('sendQR').click()}catch{alert('请填写有效的 HTTPS 网址')}}; 
+$('quitQr').onclick=()=>dialog.close();
+navigate(0);
+})();
+</script><script>
+(()=>{
+function syncFull(){
+ const active=!!document.fullscreenElement,label=active?'退出全屏':'全屏';
+ document.querySelectorAll('#full,#qFull,#screen').forEach(b=>{
+ (b.querySelector('.wide')||b).textContent=label;b.title=label;b.setAttribute('aria-label',label);
+ const path=b.querySelector('path');if(path)path.setAttribute('d',active?'M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6':'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6')
+ })
+}
+document.addEventListener('fullscreenchange',syncFull);syncFull()
+})();
+</script><style>
+#slot main.blind :is(.subs,.mini,footer,#section,#guide,#num){display:none!important}
+#slot main.blind .bar:before{content:"带谱聆听";color:#efc489}
+#slot #listenReveal{margin:14px auto;display:block;color:#f4cd99}
+#slot #listenReveal[hidden]{display:none!important}
+</style><style id="readerEdition">
+#show.inPlay{min-height:100dvh;display:flex;flex-direction:column}
+#show.inPlay #pages{margin-top:auto}
+#show.inPlay #slot{display:flex;flex:1;min-width:0}
+#show.inPlay main:not([hidden]){display:flex;flex-direction:column;width:100%;margin:0 auto;padding-block:0 10px}
+#slot main #screen{display:none}
+#slot .score{flex:1 0 auto}
+#slot #names{display:flex;flex-direction:column;padding-top:30px}
+#slot #names .lane{flex:1 0 auto;min-height:0}
+#slot main .controls,#slot main .bar,#slot main .subs,#slot main header{flex-shrink:0}
+#scene p,#scene .yiTexts p{line-break:strict;text-wrap:pretty}
+#scene h2{word-break:normal}
+@media(min-width:981px) and (max-height:940px){
+#show.inPlay #slot main{padding-inline:0}
+#slot #names .lane svg{height:23px}#slot #names .lane{height:clamp(26px,calc((100dvh - 478px)/8),62px);padding-block:0}
+#show.inPlay :is(#topline,#pages),#slot main :is(.bar,.controls,.mini,.subs,header){padding-block:5px}
+#show.inPlay #slot #keys button{font-size:13px;padding:5px}
+}
+</style><script>
+new ResizeObserver(()=>{if(!document.querySelector('main').hidden)render(a.currentTime)}).observe(document.getElementById('score'))
+</script>
+<style>
+#webAudioReady{display:flex;align-items:center;gap:14px;margin-top:26px;max-width:510px}
+#webAudioReady button{flex-shrink:0}#webAudioReady small{line-height:1.65}
+@media(max-width:750px){
+#show #topline{flex-wrap:wrap;gap:5px}#show #topline button{padding:7px}
+#show #pages{flex-wrap:wrap;gap:6px}#show #pips{display:flex;order:-1;flex-basis:100%;justify-content:space-between}
+#show #pips button{padding:8px 3px;font-size:14px}
+#webAudioReady{flex-wrap:wrap}#scene .narrow{max-width:100%}
+#show #scene{min-height:calc(100svh - 190px)}
+#show .storygrid{grid-template-columns:1fr}#show #scene .line{flex-wrap:wrap}
+#show #slot main .controls button{padding:4px}#show #slot .lane{padding:0 3px;font-size:12px}
+}</style></html>
